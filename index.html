@@ -647,7 +647,7 @@ const DATA = [
   {id:"sutra",      q:"El sutra del diamante Osho",               any:["sutra del diamante"],              none:[], t:"El sutra del diamante", a:"Osho", c:"Interior", r:"Comentario del sutra budista que desmonta toda idea fija para dejar solo el presente."},
   {id:"liberacion", q:"La liberacion del alma Michael Singer",    any:["liberacion del alma"],             none:["practica de la"], t:"La liberación del alma", a:"Michael A. Singer", c:"Interior", r:"Dejar de resistirse a lo que la vida trae y dejar de llamar «yo» a la voz que juzga."},
 
-  {id:"principe",   q:"El principe Nicolas Maquiavelo",           any:["principe"],                        none:["analisis","harry","charco","abderraman","omeya","mandragora","estado moderno","conducta de los poderosos"], t:"El príncipe", a:"Nicolás Maquiavelo", c:"Poder", r:"Cómo se toma y cómo se conserva el poder: el libro que separó la política de la moral."},
+  {id:"principe",   q:"El principe Nicolas Maquiavelo",           any:["principe"], u:"https://catalogo.biblored.gov.co/acervo/128820", none:["analisis","resumen","estudio","guia","comentado","comentario","critica","interpretacion","claves","harry","charco","abderraman","omeya","mandragora","estado moderno","conducta de los poderosos","el principe de maquiavelo"], t:"El príncipe", a:"Nicolás Maquiavelo", c:"Poder", r:"El tratado original de 1513, no un análisis sobre él: cómo se toma y se conserva el poder, y por qué la política se separa de la moral."},
   {id:"eichmann",   q:"Eichmann en Jerusalen Hannah Arendt",      any:["eichmann"],                        none:["angeles"], t:"Eichmann en Jerusalén", a:"Hannah Arendt", c:"Poder", r:"Un burócrata del exterminio y la banalidad del mal: obedecer también puede ser un crimen."},
   {id:"politica",   q:"Politica Aristoteles",                     any:["politica"],                        none:["comunicacion","cine","economia","democracia","medios","tendencias","cultural","publica","esfera"], t:"Política", a:"Aristóteles", c:"Poder", r:"El tratado que define al ser humano como animal político y a la ciudad como su forma natural."},
   {id:"castells",   q:"Comunicacion y poder Manuel Castells",     any:["comunicacion y poder"],            none:[], t:"Comunicación y poder", a:"Manuel Castells", c:"Poder", r:"El poder hoy se disputa en las redes de comunicación: quien fija el relato fija la agenda."},
@@ -1006,7 +1006,7 @@ function ficha(d){
   }
   const x = parts.join('<span class="sep">·</span>');
   return `<article class="bk">
-    <div class="t"><a href="${ver(d.q)}" target="_blank" rel="noopener" title="Comprobar en el catálogo BibloRed">${esc(d.t)}</a></div>
+    <div class="t"><a href="${d.u || ver(d.q)}" target="_blank" rel="noopener" title="${d.u ? "Ver la obra original en el catálogo BibloRed" : "Comprobar en el catálogo BibloRed"}">${esc(d.t)}</a></div>
     <div class="a">${esc(d.a)}</div>
     <p class="s">${esc(d.r || "")}</p>
     <div class="x">${x}</div>
