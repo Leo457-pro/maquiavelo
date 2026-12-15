@@ -1,0 +1,1701 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Maquiavelo · 88 libros y la Virgilio Barco</title>
+<style>
+  :root{
+    --bg:#f1e6ce; --bg2:#ebdcbe; --card:#fcf6e8; --card2:#f7eeda;
+    --line:#c6ab7e; --line2:#b2955f; --txt:#332619; --dim:#7c6650;
+    --acc:#8c3a26; --acc2:#3d6350; --warn:#8a6a1f; --bad:#9d3227; --ok:#3f6b34;
+    --ink:#2b1f15;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:
+      repeating-linear-gradient(0deg, rgba(120,90,40,.028) 0 2px, transparent 2px 5px),
+      radial-gradient(1200px 700px at 10% -10%, #fbf5e6 0%, transparent 55%),
+      radial-gradient(1000px 600px at 100% 0%, #f8efd9 0%, transparent 50%),
+      var(--bg);
+    color:var(--txt);font:16px/1.6 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    padding-bottom:80px;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.05;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  header,nav,main,footer{position:relative;z-index:1;text-shadow:0 0 9px rgba(250,243,229,.98),0 0 3px rgba(250,243,229,.96)}
+  nav a,.btn,.chip,.tag,input,select,textarea,.gate-card,footer .exit{text-shadow:none}
+  a{color:#7a3320;text-decoration:none;border-bottom:1px solid rgba(140,58,38,.28)}
+  a:hover{color:var(--acc);border-color:var(--acc)}
+  header{padding:46px 22px 26px;max-width:1120px;margin:0 auto}
+  .kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc);font-weight:700}
+  h1{font-family:"Bookman Old Style",Georgia,serif;font-size:clamp(28px,4.6vw,46px);line-height:1.1;margin:12px 0 10px;letter-spacing:-.5px;color:var(--ink)}
+  h1 span{color:var(--acc)}
+  .sub{color:var(--dim);max-width:760px;font-size:15px}
+  nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(8px);background:rgba(233,220,192,.93);border-bottom:1px solid var(--line)}
+  nav .in{max-width:1120px;margin:0 auto;display:flex;gap:6px;padding:10px 14px;overflow-x:auto;align-items:center}
+  nav a{white-space:nowrap;font-size:13.5px;color:var(--dim);padding:7px 12px;border-radius:3px;border:1px solid transparent}
+  nav a:hover{color:var(--ink);background:rgba(255,255,255,.35);border-color:var(--line);text-decoration:none}
+  main{max-width:1120px;margin:0 auto;padding:0 22px}
+  header, main, footer{background:linear-gradient(90deg,transparent 0,rgba(246,240,224,.74) 3%,rgba(246,240,224,.74) 97%,transparent 100%)}
+  section{padding:44px 0 10px;border-top:1px solid var(--line)}
+  section:first-of-type{border-top:0}
+  h2{font-family:"Bookman Old Style",Georgia,serif;font-size:24px;margin:0 0 6px;letter-spacing:-.2px;color:var(--ink)}
+  h2 .n{color:var(--acc);font-variant-numeric:tabular-nums;margin-right:10px}
+  h3.subh{font-family:"Bookman Old Style",Georgia,serif;font-size:19px;margin:34px 0 4px;color:var(--ink)}
+  .lead{color:var(--dim);font-size:14.5px;margin:0 0 22px}
+  .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+  .card{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:6px;padding:16px 17px;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 2px 6px rgba(90,65,30,.07)}
+  .card h3{margin:0 0 4px;font-size:16.5px}
+  .meta{font-size:12.5px;color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
+  .chip{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:3px;border:1px solid var(--line);color:var(--dim);margin:2px 4px 0 0;background:rgba(255,255,255,.35)}
+  .chip.ok{color:#33582a;border-color:#a9c39a;background:#e6efdc}
+  .chip.warn{color:#7a5c16;border-color:#d6bd7b;background:#f6ecd0}
+  .chip.bad{color:#8e2b21;border-color:#d9a89e;background:#f4dfd9}
+  ol.reel{margin:10px 0 0;padding-left:22px;font-size:14.5px}
+  ol.reel li{margin:5px 0}
+  .reel-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .video{display:flex;gap:12px;align-items:flex-start}
+  .video .thumb{width:52px;height:52px;border-radius:6px;display:grid;place-items:center;background:#e6efdc;color:#33582a;font-weight:800;font-size:13px;flex:0 0 auto}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th{text-align:left;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);padding:8px 10px;border-bottom:1px solid var(--line2);font-weight:600}
+  td{padding:9px 10px;border-bottom:1px solid rgba(160,130,85,.35);vertical-align:top}
+  tr:hover td{background:rgba(120,90,40,.06)}
+  a.cl{color:inherit;border-bottom:1px dotted #a68b5f;text-decoration:none}
+  a.cl:hover{color:var(--acc);border-color:var(--acc)}
+  .mono{font-family:ui-monospace,Consolas,monospace;font-size:12.5px;color:#5f4a33}
+  .progress-wrap{position:sticky;top:56px;z-index:15;background:rgba(240,227,198,.95);backdrop-filter:blur(8px);
+    border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:0 0 20px;box-shadow:0 2px 8px rgba(90,65,30,.08)}
+  .bar{height:10px;background:#e2d3b4;border:1px solid var(--line);border-radius:3px;overflow:hidden;margin-top:10px}
+  .bar i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,#8c3a26 0 8px,#a04a33 8px 16px);transition:width .35s ease}
+  .prow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:13.5px}
+  .btn{font:inherit;font-size:12.5px;padding:6px 12px;border-radius:3px;border:1px solid var(--line2);background:#f4e9d2;color:#5f4a33;cursor:pointer}
+  .btn:hover{color:var(--ink);border-color:#8a6d42;background:#fbf4e4}
+  .btn.on{color:#f9efdb;background:#8c3a26;border-color:#6f2a1a;font-weight:700}
+  .btn.ghost{background:transparent}
+  .item{display:flex;gap:14px;align-items:flex-start;background:linear-gradient(180deg,var(--card),var(--card2));
+    border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin:10px 0;transition:.2s}
+  .item:hover{border-color:var(--line2)}
+  .item.done{opacity:.6;border-color:#a9c39a}
+  .item.done .t{text-decoration:line-through}
+  .num{flex:0 0 34px;height:34px;border-radius:4px;display:grid;place-items:center;font-weight:800;
+    background:#e6efdc;color:#33582a;font-variant-numeric:tabular-nums;font-size:14px}
+  .item.done .num{background:#d8e6ca}
+  .item .body{flex:1;min-width:0}
+  .t{font-weight:700;font-size:15.5px}
+  .why{font-size:13.5px;color:var(--dim);margin-top:3px}
+  .where{font-size:12.5px;margin-top:6px;color:#6b5840}
+  input[type=checkbox]{appearance:none;width:22px;height:22px;border-radius:3px;border:1.5px solid #a68b5f;background:#fbf4e4;cursor:pointer;flex:0 0 auto;margin-top:6px;position:relative}
+  input[type=checkbox]:checked{background:#3f6b34;border-color:#3f6b34}
+  input[type=checkbox]:checked::after{content:"";position:absolute;left:7px;top:3px;width:5px;height:11px;border:solid #f8f2e2;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+  .band{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:14px 0 26px}
+  .stat{background:#f4e9d2;border:1px solid var(--line);border-radius:6px;padding:13px 15px}
+  .stat b{display:block;font-size:22px;letter-spacing:-.5px;color:var(--ink)}
+  .stat span{font-size:12px;color:var(--dim);text-transform:uppercase;letter-spacing:.09em}
+  details{background:#f4e9d2;border:1px solid var(--line);border-radius:6px;padding:12px 16px;margin:12px 0}
+  summary{cursor:pointer;font-weight:600;font-size:14.5px;color:var(--ink)}
+  details p,details ul{font-size:14px;color:var(--dim)}
+  footer{max-width:1120px;margin:40px auto 0;padding:22px;color:#8a7458;font-size:12.5px;border-top:1px solid var(--line)}
+  .tag{font-size:11px;padding:2px 7px;border-radius:3px;background:#f2e6cd;color:#6b5538;border:1px solid var(--line)}
+  .sync{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#f4e9d2;border:1px solid var(--line);
+    border-radius:6px;padding:12px 15px;margin:0 0 18px;font-size:13px;color:var(--dim)}
+  .dot{width:9px;height:9px;border-radius:50%;background:#a68b5f;flex:0 0 auto}
+  .dot.live{background:var(--ok);box-shadow:0 0 0 4px rgba(63,107,52,.15)}
+  .dot.busy{background:var(--warn);animation:pulse 1s infinite}
+  @keyframes pulse{50%{opacity:.35}}
+  @media (max-width:760px){
+    nav .in{flex-wrap:wrap;overflow:visible;gap:4px}
+    nav a{font-size:12.5px;padding:6px 9px}
+    .sync{display:grid;grid-template-columns:auto 1fr;gap:8px 10px;align-items:center}
+    .sync #syncBtn,.sync #syncprog{grid-column:1 / -1;justify-self:start}
+    #maqBtn{padding:5px;gap:0}
+    #maqBtn b{display:none}
+    #maqBtn img{width:42px;height:42px}
+    #maqPanel{right:8px;left:8px;width:auto;bottom:70px;max-height:76vh}
+    .maq-head img{width:40px;height:40px}
+    #hoja .pluma{opacity:.18 !important}
+  }
+  @media (max-width:600px){ header{padding:30px 16px 18px} main{padding:0 16px} .progress-wrap{top:48px} }
+
+  /* ---- pantalla de acceso (tapa de libro) ---- */
+  body.locked{overflow:hidden}
+  body.locked > header, body.locked > nav, body.locked > main, body.locked > footer{visibility:hidden}
+  #gate{position:fixed;inset:0;z-index:100;display:none;place-items:center;padding:22px;
+    background:radial-gradient(900px 500px at 20% 0%,#7a4a35 0%,transparent 60%),#3b211a}
+  body.locked #gate{display:grid}
+  .gate-card{width:100%;max-width:390px;background:linear-gradient(160deg,#5e2c21,#47201a);
+    border:1px solid #8a5a3a;border-radius:6px;padding:30px 26px;box-shadow:0 30px 80px rgba(20,8,4,.6),inset 0 0 0 6px rgba(255,225,170,.05);
+    animation:pop .35s ease}
+  @keyframes pop{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+  .lock-ico{width:48px;height:48px;border-radius:4px;display:grid;place-items:center;background:#3b211a;
+    color:#e0b86a;font-size:22px;margin-bottom:16px;border:1px solid #7a4a35}
+  .gate-card h2{margin:0 0 6px;font-size:21px;letter-spacing:-.2px;color:#f3e2c2}
+  .gate-card p{margin:0 0 20px;color:#d9c3a2;font-size:13.5px}
+  .gate-card input{width:100%;font:inherit;font-size:16px;letter-spacing:.12em;padding:13px 14px;border-radius:3px;
+    border:1px solid #7a4a35;background:#3a1d17;color:#f6ead4;outline:none}
+  .gate-card input:focus{border-color:#e0b86a;box-shadow:0 0 0 3px rgba(224,184,106,.16)}
+  .gate-card button{width:100%;margin-top:12px;font:inherit;font-weight:700;font-size:14.5px;padding:13px;
+    border-radius:3px;border:0;cursor:pointer;color:#3a1d17;background:linear-gradient(90deg,#e0b86a,#c99a4a)}
+  .gate-card button:hover{filter:brightness(1.06)}
+  .err{min-height:18px;margin-top:10px;font-size:12.5px;color:#f0a090;text-align:center}
+  .shake{animation:sh .3s}
+  @keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+  .exit{font-size:12px;color:#8a7458;cursor:pointer;background:none;border:0;font-family:inherit;padding:8px 13px;border-radius:3px}
+  .exit:hover{color:#9d3227;background:rgba(255,255,255,.35)}
+
+  /* ---- vigía (autocontrol) ---- */
+  .vigia{position:fixed;left:14px;bottom:14px;z-index:60;font-size:12.5px}
+  .vigia-btn{display:flex;align-items:center;gap:8px;background:rgba(247,238,218,.96);border:1px solid var(--line);color:#5f4a33;
+    padding:8px 13px;border-radius:4px;cursor:pointer;font:inherit;font-size:12.5px;box-shadow:0 8px 20px rgba(90,65,30,.2)}
+  .vigia-btn:hover{border-color:var(--line2)}
+  .vdot{width:9px;height:9px;border-radius:50%;background:#a68b5f;flex:0 0 auto}
+  .vdot.ok{background:#3f6b34;box-shadow:0 0 0 4px rgba(63,107,52,.15)}
+  .vdot.warn{background:#8a6a1f}
+  .vdot.bad{background:#9d3227}
+  .vigia-panel{position:absolute;left:0;bottom:44px;width:min(390px,86vw);background:#f7eeda;border:1px solid var(--line);
+    border-radius:6px;padding:13px 14px;box-shadow:0 18px 40px rgba(60,40,15,.25)}
+  .vhead{font-weight:700;font-size:13px;margin-bottom:3px;color:var(--ink)}
+  .vsub{font-size:11.5px;color:#7c6650;margin-bottom:9px}
+  .vlist{max-height:210px;overflow:auto;display:grid;gap:5px}
+  .vrow{font-size:11.5px;color:#5f4a33;line-height:1.35}
+  .vtime{color:#8a7458;font-family:ui-monospace,Consolas,monospace}
+  .vk{font-size:10px;padding:1px 6px;border-radius:3px;background:#efe2c6;border:1px solid var(--line);color:#6b5538}
+  .vk.fix{color:#33582a;border-color:#a9c39a;background:#e6efdc}
+  .vk.warn{color:#7a5c16;border-color:#d6bd7b;background:#f6ecd0}
+  .vfoot{font-size:10.5px;color:#8a7458;margin-top:9px;line-height:1.4}
+  #via{font-size:11.5px;color:var(--acc2);margin:7px 0 0;line-height:1.4}
+
+  /* ---- mi lectura ---- */
+  .reader{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin:0 0 20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.55)}
+  .fl-row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px}
+  .fl-row label{flex:1 1 190px;font-size:12px;color:var(--dim);text-transform:uppercase;letter-spacing:.08em;display:block}
+  .fl-row input,.fl-row select,.fl-row textarea{
+    width:100%;font:inherit;font-size:14.5px;padding:8px 10px;border-radius:3px;border:1px solid var(--line2);background:#fcf6e7;color:var(--ink);outline:none;margin-top:4px
+  }
+  .fl-row input:focus,.fl-row textarea:focus,.fl-row select:focus{border-color:var(--acc);box-shadow:0 0 0 2px rgba(140,58,38,.12)}
+  .fl-foto{align-items:flex-end}
+  .file{flex:1 1 190px;font-size:12px;color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
+  .file input{font-size:12px;padding:6px;background:#f4e9d2}
+  .prev img{max-height:74px;border:1px solid var(--line);border-radius:3px;display:block}
+  .ml-list{display:grid;gap:14px}
+  .ml-card{display:flex;gap:16px;background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:6px;padding:14px 16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.55)}
+  .ml-card .cover{width:86px;flex:0 0 86px;height:124px;object-fit:cover;border:1px solid var(--line2);border-radius:2px;box-shadow:2px 2px 0 rgba(90,65,30,.18);background:#e2d3b4}
+  .ml-card .cover.empty{display:grid;place-items:center;color:#a68b5f;font-size:28px}
+  .ml-main{flex:1;min-width:0}
+  .ml-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+  .ml-title{font-weight:700;font-size:16.5px;color:var(--ink)}
+  .ml-author{color:var(--dim);font-size:13.5px}
+  .ml-prog{margin:10px 0 4px;height:8px;background:#e2d3b4;border:1px solid var(--line);border-radius:2px;overflow:hidden}
+  .ml-prog i{display:block;height:100%;background:repeating-linear-gradient(45deg,#3d6350 0 8px,#4f7a63 8px 16px)}
+  .ml-num{font-size:12.5px;color:#6b5840;display:flex;justify-content:space-between;gap:10px}
+  .ml-note{font-size:13.5px;color:#5f4a33;margin:8px 0 0;font-style:italic}
+  .ml-sit{font-size:12.5px;margin-top:8px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+  .ml-act{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .ml-act .btn{font-size:12px;padding:4px 10px}
+  .empty-note{color:var(--dim);font-size:14px;padding:10px 0}
+  .ia-box{margin-top:14px;background:linear-gradient(180deg,#f8f0dc,#f1e4c8);border:1px solid var(--line);border-radius:6px;padding:16px 18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.55)}
+  .ia-head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:8px}
+  .ia-head b{font-family:"Bookman Old Style",Georgia,serif;font-size:16px;color:var(--ink)}
+  .ia-head span{font-size:11.5px;color:var(--dim)}
+  .ia-chat{display:grid;gap:10px;margin:10px 0;max-height:420px;overflow:auto}
+  .ia-msg{font-size:14px;line-height:1.55;padding:9px 12px;border-radius:4px;border:1px solid var(--line);background:rgba(255,255,255,.4);white-space:pre-wrap}
+  .ia-msg.user{background:#efe0c0;border-color:var(--line2);justify-self:end;max-width:85%}
+  .ia-msg.bot{background:#fbf5e6}
+  .ia-msg.bot h4{margin:6px 0 2px;font-size:14px;color:var(--acc)}
+  .ia-msg .src{font-size:11.5px;color:var(--dim);margin-top:4px}
+  .ia-form{display:flex;gap:8px;flex-wrap:wrap}
+  .ia-form input{flex:1 1 280px;font:inherit;font-size:14.5px;padding:10px 12px;border-radius:3px;border:1px solid var(--line2);background:#fcf6e7;color:var(--ink);outline:none}
+  .ia-form input:focus{border-color:var(--acc)}
+  .ia-form button{font:inherit;font-size:14px;padding:10px 16px;border-radius:3px;border:1px solid #6f2a1a;background:#8c3a26;color:#f9efdb;cursor:pointer;font-weight:700}
+  .ia-form button:hover{filter:brightness(1.08)}
+  .ia-chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+  .ia-chips button{font:inherit;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:#6b5538;cursor:pointer}
+  .ia-chips button:hover{background:#efe0c0;color:var(--ink)}
+  .dispo{border:1px solid var(--line);background:#fbf5e6;border-radius:3px;padding:8px 10px;margin-top:8px;font-size:13px}
+  .dispo .h{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);margin-bottom:2px}
+  .spin{display:inline-block;width:12px;height:12px;border:2px solid var(--line2);border-top-color:var(--acc);border-radius:50%;animation:sp .8s linear infinite;vertical-align:-2px;margin-right:6px}
+  @keyframes sp{to{transform:rotate(360deg)}}
+
+  /* ---- catálogo por temas ---- */
+  .catalogo{margin-top:22px}
+  .cat{margin:0 0 30px}
+  .cat > h3{font-family:"Bookman Old Style",Georgia,serif;font-size:19px;margin:0 0 3px;color:var(--ink);
+    display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .cat > h3 .cnt{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-size:12px;font-weight:400;
+    color:var(--dim);letter-spacing:.02em}
+  .cat > h3::after{content:"";flex:1 1 40px;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+  .bks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+  @media (max-width:920px){.bks{grid-template-columns:1fr}}
+  .bk{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);
+    border-radius:5px;padding:11px 13px 12px;box-shadow:0 1px 0 rgba(255,255,255,.5) inset}
+  .bk .t{font-family:"Bookman Old Style",Georgia,serif;font-size:15.5px;line-height:1.25;color:var(--ink)}
+  .bk .t a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(140,58,38,.22)}
+  .bk .t a:hover{color:var(--acc);border-color:var(--acc)}
+  .bk .a{font-size:12px;color:var(--dim);margin-top:1px}
+  .bk .s{font-size:13px;line-height:1.5;color:#48392a;margin:6px 0 8px}
+  .bk .x{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:11.5px;color:var(--dim)}
+  .bk .x .sep{color:#c0a578}
+  .notas{margin:0 0 26px}
+  .notas summary{cursor:pointer;font-size:13.5px;color:var(--acc);font-weight:700}
+  .notas ul{margin:8px 0 0;padding-left:20px;font-size:13px;color:#5c4a38;line-height:1.6}
+  .notas li{margin:3px 0}
+
+  /* ---- pestañas ---- */
+  main > section{display:none}
+  main > section.on{display:block;animation:fadeTab .26s ease}
+  @keyframes fadeTab{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  nav a.on{color:#f9efdb;background:#8c3a26;border-color:#6f2a1a;font-weight:700}
+  nav a.on:hover{color:#fff6e4;background:#7d3221;border-color:#6f2a1a}
+
+  /* ---- Maquiavelo: el consejero ---- */
+  #maqBtn{position:fixed;right:16px;bottom:16px;z-index:70;display:flex;align-items:center;gap:10px;
+    background:linear-gradient(180deg,#5e2c21,#45201a);color:#f6e8cd;border:1px solid #8a5a3a;
+    padding:7px 15px 7px 7px;border-radius:999px;cursor:pointer;font:inherit;font-size:13.5px;
+    box-shadow:0 12px 30px rgba(50,25,12,.30)}
+  #maqBtn img{width:36px;height:36px;border-radius:50%;border:1px solid #c99a4a;object-fit:cover;display:block}
+  #maqBtn b{font-family:"Bookman Old Style",Georgia,serif;letter-spacing:.2px;font-weight:700}
+  #maqBtn:hover{filter:brightness(1.08)}
+  #maqPanel{position:fixed;right:16px;bottom:76px;z-index:71;width:min(430px,94vw);
+    max-height:min(78vh,680px);display:none;flex-direction:column;overflow:hidden;
+    background:linear-gradient(180deg,#fbf4e4,#f3e7ca);border:1px solid var(--line2);border-radius:8px;
+    box-shadow:0 28px 64px rgba(50,25,12,.34)}
+  #maqPanel.open{display:flex}
+  .maq-head{display:flex;gap:12px;align-items:center;padding:11px 13px;flex:0 0 auto;
+    background:linear-gradient(180deg,#5e2c21,#48221a);color:#f6e8cd;border-bottom:1px solid #7a4a35}
+  .maq-head img{width:46px;height:46px;border-radius:50%;border:1px solid #c99a4a;object-fit:cover;
+    box-shadow:0 0 0 2px rgba(224,184,106,.18);flex:0 0 auto}
+  .maq-head .nm{font-family:"Bookman Old Style",Georgia,serif;font-size:17px;line-height:1.15;color:#fbf0d8}
+  .maq-head .st{font-size:11px;color:#e3cba7;letter-spacing:.03em}
+  .maq-close{margin-left:auto;background:none;border:0;color:#e0b86a;font-size:22px;line-height:1;cursor:pointer;padding:2px 6px}
+  .maq-close:hover{color:#fff2d6}
+  .maq-body{padding:12px 14px 14px;overflow:auto;flex:1 1 auto}
+  #maqPanel .ia-chat{max-height:none;margin:8px 0 10px}
+  .maq-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 0}
+  .maq-tabs button{font:inherit;font-size:12px;padding:5px 11px;border-radius:3px;border:1px solid var(--line2);
+    background:#f6ecd6;color:#6b5538;cursor:pointer}
+  .maq-tabs button:hover{background:#efe0c0;color:var(--ink);border-color:#8a6d42}
+  .maq-tabs button.ir{background:#8c3a26;border-color:#6f2a1a;color:#f9efdb;font-weight:700}
+  .maq-tabs button.ir:hover{filter:brightness(1.08)}
+  .maq-hint{font-size:11px;color:var(--dim);margin:8px 0 0;line-height:1.45}
+
+  /* ---- el dorso de la hoja: frases a pluma, manchas y lagrimas secas ---- */
+  body{position:relative}
+  #hoja{position:absolute;left:0;top:0;width:100%;height:100%;z-index:0;pointer-events:none;overflow:hidden}
+  body.locked #hoja{display:none}
+  #hoja > *{position:absolute}
+  #hoja .pluma{
+    font-family:"Segoe Script","Bradley Hand ITC","Lucida Handwriting","Brush Script MT",cursive;
+    color:#150e08;line-height:1.2;white-space:pre-line;letter-spacing:.1px;
+    font-weight:700;-webkit-text-stroke:.25px rgba(21,14,8,.45);
+    text-shadow:0 0 1px rgba(21,14,8,.28);
+    mix-blend-mode:multiply;
+  }
+  #hoja .pluma small{display:block;font-size:.6em;opacity:.9;margin-top:5px;letter-spacing:.3px}
+  /* manchas de tinta y de taza */
+  #hoja .mancha{filter:blur(1.6px);background:radial-gradient(circle at 42% 38%,rgba(112,76,34,.16),rgba(112,76,34,.08) 55%,rgba(112,76,34,.02) 74%,transparent 80%);
+    border-radius:47% 53% 42% 58%/56% 44% 56% 44%}
+  #hoja .mancha.b{background:radial-gradient(circle at 60% 45%,rgba(70,52,30,.13),rgba(70,52,30,.05) 58%,transparent 76%);
+    border-radius:57% 43% 61% 39%/44% 62% 38% 56%}
+  #hoja .anillo{filter:blur(.8px);border-radius:50%;
+    border:7px solid rgba(132,94,44,.13);
+    box-shadow:inset 0 0 22px rgba(132,94,44,.09),0 0 18px rgba(132,94,44,.05)}
+  #hoja .salpico{filter:blur(.4px);background:rgba(86,62,32,.2);border-radius:50%}
+  /* lagrimas secas: manchas de agua con el borde algo mas oscuro */
+  #hoja .lagrima{filter:blur(.9px);
+    background:radial-gradient(circle at 46% 44%,rgba(150,169,174,.04),rgba(150,169,174,.10) 56%,rgba(118,140,146,.18) 78%,rgba(118,140,146,.05) 90%,transparent 97%);
+    border-radius:54% 46% 61% 39%/43% 57% 43% 57%;
+    box-shadow:inset 0 0 0 1.5px rgba(112,134,140,.18),inset 0 0 22px rgba(112,134,140,.10)}
+  #hoja .lagrima.b{border-radius:44% 56% 39% 61%/61% 39% 61% 39%;
+    background:radial-gradient(circle at 55% 40%,rgba(150,169,174,.03),rgba(150,169,174,.09) 62%,rgba(124,145,151,.12) 84%,transparent 96%)}
+  #hoja .lagrima.c{border-radius:46% 54% 52% 48%/16% 22% 78% 82%;
+    background:linear-gradient(180deg,rgba(140,160,166,.10),rgba(140,160,166,.04) 78%,transparent);
+    border-bottom:1px solid rgba(118,138,144,.14);box-shadow:none}
+  @media (max-width:1200px){ #hoja .pluma.v{display:none} }
+  @media (max-width:720px){
+    #hoja .pluma{opacity:.24!important}
+    #hoja .mancha,#hoja .anillo{opacity:.6}
+  }
+</style>
+</head>
+<body class="locked">
+
+<div id="hoja" aria-hidden="true">
+  <!-- frases de los autores del portafolio, a pluma sobre el dorso -->
+  <p class="pluma" style="left:3%;top:368px;max-width:360px;font-size:25px;transform:rotate(-7deg);opacity:0.30">Quien controla el pasado<br>controla el futuro.<small>&mdash; Orwell</small></p>
+  <p class="pluma" style="left:62%;top:575px;max-width:360px;font-size:26px;transform:rotate(4deg);opacity:0.28">Un libro debe ser el hacha<br>que rompa el mar helado.<small>&mdash; Kafka</small></p>
+  <p class="pluma" style="left:82%;top:805px;max-width:360px;font-size:23px;transform:rotate(8deg);opacity:0.26">Me rebelo, luego somos.<small>&mdash; Camus</small></p>
+  <p class="pluma" style="left:4%;top:1150px;max-width:360px;font-size:24px;transform:rotate(-4deg);opacity:0.29">El hombre está condenado<br>a ser libre.<small>&mdash; Sartre</small></p>
+  <p class="pluma" style="left:66%;top:1495px;max-width:360px;font-size:22px;transform:rotate(-6deg);opacity:0.27">Hay que imaginar<br>a Sísifo feliz.<small>&mdash; Camus</small></p>
+  <p class="pluma" style="left:11%;top:1840px;max-width:360px;font-size:24px;transform:rotate(5deg);opacity:0.30">Quien tiene un porqué<br>soporta casi cualquier cómo.<small>&mdash; Nietzsche</small></p>
+  <p class="pluma" style="left:44%;top:2185px;max-width:360px;font-size:21px;transform:rotate(0deg);opacity:0.28">El hombre es el lobo del hombre.<small>&mdash; Hobbes</small></p>
+  <p class="pluma" style="left:78%;top:2530px;max-width:360px;font-size:23px;transform:rotate(-5deg);opacity:0.26">Somos animales suspendidos<br>en redes de significado.<small>&mdash; Weber</small></p>
+  <p class="pluma" style="left:2%;top:2875px;max-width:360px;font-size:22px;transform:rotate(2deg);opacity:0.29">Nadie tiene derecho a obedecer.<small>&mdash; Arendt</small></p>
+  <p class="pluma" style="left:58%;top:3220px;max-width:360px;font-size:23px;transform:rotate(6deg);opacity:0.27">El mundo es un escenario.<small>&mdash; Shakespeare</small></p>
+  <p class="pluma" style="left:14%;top:3565px;max-width:360px;font-size:25px;transform:rotate(-3deg);opacity:0.30">La vida no es la que uno vivió,<br>sino la que recuerda.<small>&mdash; García Márquez</small></p>
+  <p class="pluma" style="left:84%;top:3910px;max-width:360px;font-size:22px;transform:rotate(7deg);opacity:0.28">Conoce a tu enemigo<br>y conócete a ti.<small>&mdash; Sun Tzu</small></p>
+  <p class="pluma" style="left:30%;top:4255px;max-width:360px;font-size:21px;transform:rotate(-4deg);opacity:0.26">Así seguimos, barcas<br>contra la corriente.<small>&mdash; Fitzgerald</small></p>
+  <p class="pluma" style="left:6%;top:4600px;max-width:360px;font-size:24px;transform:rotate(4deg);opacity:0.29">Una habitación propia<br>y algo de dinero.<small>&mdash; Woolf</small></p>
+  <p class="pluma" style="left:70%;top:4945px;max-width:360px;font-size:22px;transform:rotate(-2deg);opacity:0.27">El conocimiento es peligroso.<small>&mdash; Shelley</small></p>
+  <p class="pluma" style="left:24%;top:5290px;max-width:360px;font-size:21px;transform:rotate(-8deg);opacity:0.30">Más vale ser temido que amado.<small>&mdash; Maquiavelo</small></p>
+  <p class="pluma" style="left:60%;top:5635px;max-width:360px;font-size:24px;transform:rotate(3deg);opacity:0.28">La existencia precede<br>a la esencia.<small>&mdash; Sartre</small></p>
+  <p class="pluma" style="left:4%;top:5980px;max-width:360px;font-size:25px;transform:rotate(-6deg);opacity:0.26">Madame Bovary soy yo.<small>&mdash; Flaubert</small></p>
+  <p class="pluma" style="left:76%;top:6325px;max-width:360px;font-size:22px;transform:rotate(5deg);opacity:0.29">El hombre es por naturaleza<br>un animal político.<small>&mdash; Aristóteles</small></p>
+  <p class="pluma" style="left:12%;top:6670px;max-width:360px;font-size:23px;transform:rotate(-3deg);opacity:0.27">Aprender sin pensar es inútil;<br>pensar sin aprender, peligroso.<small>&mdash; Confucio</small></p>
+  <p class="pluma" style="left:52%;top:7015px;max-width:360px;font-size:24px;transform:rotate(7deg);opacity:0.30">El mundo rompe a todos.<small>&mdash; Hemingway</small></p>
+  <p class="pluma" style="left:82%;top:7360px;max-width:360px;font-size:23px;transform:rotate(-5deg);opacity:0.28">La belleza salvará al mundo.<small>&mdash; Dostoievski</small></p>
+  <p class="pluma" style="left:6%;top:7705px;max-width:360px;font-size:23px;transform:rotate(2deg);opacity:0.26">La lucha contra el poder es la<br>memoria contra el olvido.<small>&mdash; Kundera</small></p>
+  <p class="pluma" style="left:62%;top:8050px;max-width:360px;font-size:22px;transform:rotate(-4deg);opacity:0.29">La sabiduría no se comunica, se vive.<small>&mdash; Hesse</small></p>
+  <p class="pluma" style="left:26%;top:8395px;max-width:360px;font-size:22px;transform:rotate(6deg);opacity:0.27">No hay hechos, solo interpretaciones.<small>&mdash; Nietzsche</small></p>
+  <p class="pluma" style="left:84%;top:8740px;max-width:360px;font-size:23px;transform:rotate(-6deg);opacity:0.30">El perdón es la llave<br>de la libertad.<small>&mdash; Arendt</small></p>
+  <p class="pluma" style="left:10%;top:9085px;max-width:360px;font-size:22px;transform:rotate(3deg);opacity:0.28">La política es el lento<br>taladrar de tablas duras.<small>&mdash; Weber</small></p>
+  <p class="pluma" style="left:48%;top:9430px;max-width:360px;font-size:22px;transform:rotate(-3deg);opacity:0.26">Los libros que de verdad me gustan<br>son los que quisieras que el autor<br>fuera amigo tuyo.<small>&mdash; Salinger</small></p>
+  <p class="pluma" style="left:76%;top:9775px;max-width:360px;font-size:23px;transform:rotate(6deg);opacity:0.29">Sin poder común no hay ley.<small>&mdash; Hobbes</small></p>
+  <p class="pluma" style="left:4%;top:10120px;max-width:360px;font-size:24px;transform:rotate(-5deg);opacity:0.27">El secreto de una buena vejez<br>es un pacto con la soledad.<small>&mdash; García Márquez</small></p>
+  <p class="pluma" style="left:58%;top:10465px;max-width:360px;font-size:22px;transform:rotate(4deg);opacity:0.30">No hay nada más bello<br>que el sol en los libros.<small>&mdash; Flaubert</small></p>
+  <p class="pluma" style="left:22%;top:10810px;max-width:360px;font-size:23px;transform:rotate(-2deg);opacity:0.28">El pensamiento lo hace todo.<small>&mdash; Shakespeare</small></p>
+
+  <!-- manchas de tinta y de taza -->
+  <div class="mancha" style="left:12%;top:345px;width:340px;height:300px;transform:rotate(-12deg)"></div>
+  <div class="mancha b" style="left:70%;top:1035px;width:300px;height:260px;transform:rotate(22deg)"></div>
+  <div class="mancha" style="left:34%;top:2070px;width:220px;height:200px;transform:rotate(40deg)"></div>
+  <div class="mancha b" style="left:80%;top:3105px;width:340px;height:300px;transform:rotate(-18deg)"></div>
+  <div class="mancha" style="left:8%;top:4140px;width:300px;height:270px;transform:rotate(14deg)"></div>
+  <div class="mancha b" style="left:46%;top:5175px;width:260px;height:230px;transform:rotate(-30deg)"></div>
+  <div class="mancha" style="left:76%;top:6210px;width:320px;height:280px;transform:rotate(10deg)"></div>
+  <div class="mancha b" style="left:18%;top:7245px;width:280px;height:250px;transform:rotate(-14deg)"></div>
+  <div class="mancha" style="left:58%;top:8280px;width:330px;height:290px;transform:rotate(26deg)"></div>
+  <div class="mancha b" style="left:30%;top:9315px;width:300px;height:260px;transform:rotate(-20deg)"></div>
+  <div class="mancha" style="left:82%;top:10235px;width:320px;height:280px;transform:rotate(8deg)"></div>
+  <div class="mancha b" style="left:6%;top:10925px;width:280px;height:240px;transform:rotate(-10deg)"></div>
+  <div class="anillo" style="left:62%;top:1725px;width:180px;height:160px;transform:rotate(-14deg) scaleY(.93)"></div>
+  <div class="anillo" style="left:14%;top:4830px;width:130px;height:116px;transform:rotate(9deg) scaleY(.93)"></div>
+  <div class="anillo" style="left:72%;top:7590px;width:168px;height:150px;transform:rotate(22deg) scaleY(.93)"></div>
+  <div class="anillo" style="left:26%;top:9890px;width:120px;height:108px;transform:rotate(-8deg) scaleY(.93)"></div>
+  <div class="anillo" style="left:86%;top:4600px;width:140px;height:124px;transform:rotate(5deg) scaleY(.93)"></div>
+  <div class="salpico" style="left:14%;top:805px;width:7px;height:7px"></div>
+  <div class="salpico" style="left:18%;top:1150px;width:4px;height:4px"></div>
+  <div class="salpico" style="left:11%;top:1380px;width:5px;height:5px"></div>
+  <div class="salpico" style="left:68%;top:1380px;width:8px;height:8px"></div>
+  <div class="salpico" style="left:72%;top:1840px;width:4px;height:4px"></div>
+  <div class="salpico" style="left:36%;top:2415px;width:5px;height:5px"></div>
+  <div class="salpico" style="left:82%;top:3450px;width:6px;height:6px"></div>
+  <div class="salpico" style="left:9%;top:4485px;width:4px;height:4px"></div>
+  <div class="salpico" style="left:48%;top:5520px;width:7px;height:7px"></div>
+  <div class="salpico" style="left:78%;top:6555px;width:5px;height:5px"></div>
+  <div class="salpico" style="left:20%;top:7590px;width:6px;height:6px"></div>
+  <div class="salpico" style="left:60%;top:8625px;width:8px;height:8px"></div>
+  <div class="salpico" style="left:32%;top:9660px;width:5px;height:5px"></div>
+  <div class="salpico" style="left:84%;top:10580px;width:6px;height:6px"></div>
+  <div class="salpico" style="left:8%;top:11155px;width:4px;height:4px"></div>
+
+  <!-- lágrimas secas sobre el papel -->
+  <div class="lagrima" style="left:58%;top:690px;width:96px;height:84px;transform:rotate(6deg)"></div>
+  <div class="lagrima b" style="left:20%;top:1380px;width:120px;height:96px;transform:rotate(-8deg)"></div>
+  <div class="lagrima c" style="left:88%;top:2300px;width:80px;height:130px;transform:rotate(4deg)"></div>
+  <div class="lagrima b" style="left:40%;top:2760px;width:110px;height:92px;transform:rotate(12deg)"></div>
+  <div class="lagrima" style="left:6%;top:3795px;width:90px;height:80px;transform:rotate(-5deg)"></div>
+  <div class="lagrima c" style="left:74%;top:4370px;width:96px;height:150px;transform:rotate(-3deg)"></div>
+  <div class="lagrima b" style="left:28%;top:5750px;width:130px;height:104px;transform:rotate(8deg)"></div>
+  <div class="lagrima" style="left:62%;top:6555px;width:100px;height:88px;transform:rotate(-6deg)"></div>
+  <div class="lagrima b" style="left:12%;top:8280px;width:116px;height:96px;transform:rotate(10deg)"></div>
+  <div class="lagrima c" style="left:80%;top:8970px;width:84px;height:140px;transform:rotate(5deg)"></div>
+  <div class="lagrima" style="left:44%;top:10005px;width:108px;height:90px;transform:rotate(-9deg)"></div>
+  <div class="lagrima b" style="left:68%;top:10925px;width:96px;height:82px;transform:rotate(7deg)"></div>
+</div>
+
+<div id="gate">
+  <form class="gate-card" id="gateForm" autocomplete="off">
+    <div class="lock-ico">🔒</div>
+    <h2>Maquiavelo</h2>
+    <p>Escribe la clave para entrar.</p>
+    <input id="pass" type="password" placeholder="••••••" autofocus aria-label="Clave de acceso">
+    <button type="submit">Entrar</button>
+    <div class="err" id="err"></div>
+  </form>
+</div>
+
+<header>
+  <div class="kicker">Maquiavelo · consejero de lectura · sincronizado con BibloRed</div>
+  <h1><span id="h1n">88 libros</span> y qué hay en la Virgilio Barco</h1>
+  <p class="sub">Los 88 títulos agrupados por tema, con un resumen de cada uno y el estado real en la Biblioteca Virgilio Barco (catálogo BibloRed, filtro de sede). Marca lo que ya leíste en “Mi lectura”: se guarda en tu navegador.</p>
+</header>
+
+<nav><div class="in">
+  <a href="#libros" data-tab="libros" role="tab">Libros</a>
+  <a href="#milectura" data-tab="milectura" role="tab">Mi lectura</a>
+  <a href="#comprar" data-tab="comprar" role="tab">Comprar</a>
+  <button class="exit" id="abrirMaqNav" title="Abrir a Maquiavelo" style="color:#8c3a26;font-weight:700">Maquiavelo</button>
+  <button class="exit" id="salir" title="Cerrar sesión">Salir</button>
+</div></nav>
+
+<main>
+
+<!-- ============ LOS LIBROS ============ -->
+<section id="libros">
+  <h2><span class="n">01</span>Los libros, por temas</h2>
+  <p class="lead">Ochenta y ocho títulos, agrupados por tema y con un resumen de cada uno. Debajo de cada ficha va el estado real en la <b>Biblioteca Virgilio Barco</b> (catálogo BibloRed, filtro de sede) y el número topográfico para ir directo a la estantería.</p>
+
+  <div class="sync">
+    <span class="dot" id="dot"></span>
+    <span id="synctxt">Sin sincronizar todavía…</span>
+    <button class="btn" id="syncBtn">Sincronizar ahora</button>
+    <span id="syncprog" style="font-size:12px"></span>
+  </div>
+
+  <div class="band">
+    <div class="stat"><b id="stDisp">22</b><span>disponibles ahora</span></div>
+    <div class="stat"><b id="stLoan">15</b><span>prestados / en tránsito</span></div>
+    <div class="stat"><b id="stNone">51</b><span>no están en la sede</span></div>
+    <div class="stat"><b>88</b><span>títulos en 13 temas</span></div>
+  </div>
+
+  <details class="notas">
+    <summary>Cómo leer los estados del catálogo</summary>
+    <ul>
+      <li><b>disponible</b>: al menos un ejemplar de Virgilio Barco marcado <span class="mono">Normal</span> y prestable, con topográfico real. El topográfico enlaza a la lista de ejemplares para comprobarlo.</li>
+      <li><b>prestado</b>: vuelve en la fecha indicada. Si la fecha ya pasó, el sistema está desactualizado: pregunta en el mostrador.</li>
+      <li><b>en tránsito</b>: viene de otra sede; todavía no está en estantería.</li>
+      <li><b>no está en la sede</b>: BibloRed no reporta ejemplar allí. Los precios de Buscalibre están en <a href="#comprar">Comprar</a>.</li>
+      <li>Si el detalle dice <b>Libro Viajero</b> o <b>Sonoteca</b>, no es una copia de estantería normal: confírmalo antes de ir.</li>
+    </ul>
+  </details>
+
+  <div class="catalogo" id="catalogo"></div>
+</section>
+
+<section id="milectura">
+  <h2><span class="n">02</span>Lo que estoy leyendo</h2>
+  <p class="lead">Anota el libro, en qué página vas y súbele una foto a la portada. Al guardarlo, la página comprueba sola si está en la <b>Virgilio Barco</b> y, si no, si lo tiene la <b>Librería Merlín</b>. Los datos y la foto quedan solo en este navegador.</p>
+
+  <form class="reader" id="formLibro" autocomplete="off">
+    <div class="fl-row">
+      <label>Título<input id="mlT" required placeholder="Ej. Siddhartha"></label>
+      <label>Autor<input id="mlA" placeholder="Ej. Hermann Hesse"></label>
+    </div>
+    <div class="fl-row">
+      <label>Estado
+        <select id="mlS">
+          <option value="leyendo">Leyendo</option>
+          <option value="terminado">Terminado</option>
+          <option value="pendiente">Pendiente</option>
+        </select>
+      </label>
+      <label>Página en la que voy<input id="mlP" type="number" min="0" step="1" placeholder="0"></label>
+      <label>Total de páginas<input id="mlN" type="number" min="1" step="1" placeholder="—"></label>
+    </div>
+    <div class="fl-row">
+      <label>Nota (opcional)<textarea id="mlNota" rows="2" placeholder="Qué te está pareciendo…"></textarea></label>
+    </div>
+    <div class="fl-row fl-foto">
+      <label class="file">Foto de la portada<input id="mlFoto" type="file" accept="image/*"></label>
+      <div class="prev" id="mlPrev"></div>
+      <button class="btn on" type="submit" id="mlAdd">Añadir a mi lectura</button>
+    </div>
+  </form>
+
+  <div class="ml-list" id="mlList"></div>
+
+  <h3 class="subh">Consejo y búsqueda</h3>
+  <p class="lead">Maquiavelo parte de lo que estás leyendo y del catálogo de libros. Cada libro que propone se comprueba en la Virgilio Barco y en Merlín, y él mismo te abre la pestaña que corresponda.</p>
+
+  <div class="ia-box" style="display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+    <div style="display:flex;gap:12px;align-items:center;min-width:0">
+      <img class="maq-mini" alt="Maquiavelo" style="width:52px;height:52px;border-radius:50%;border:1px solid var(--line2);object-fit:cover;flex:0 0 auto">
+      <div><b style="font-family:'Bookman Old Style',Georgia,serif;font-size:16px;color:var(--ink)">Maquiavelo</b>
+        <div style="font-size:12.5px;color:var(--dim);line-height:1.4">Pregúntale por un título o pídele consejo. Responde con su voz de florentino y te lleva a la pestaña que toque.</div></div>
+    </div>
+    <button class="btn on" id="abrirMaq2" style="padding:9px 16px">Hablar con Maquiavelo</button>
+  </div>
+</section>
+
+<!-- ============ COMPRAR ============ -->
+<section id="comprar">
+  <h2><span class="n">03</span>Los que no están: dónde comprarlos</h2>
+  <p class="lead">Títulos del catálogo que no están en la sede, con el precio de Buscalibre Colombia (envío nacional) al 09/12/2026 y enlace directo a la tienda.</p>
+  <table>
+    <thead><tr><th>Libro</th><th>Precio</th><th>Dónde</th></tr></thead>
+    <tbody>
+      <tr><td>46 cartas estoicas</td><td>$71.179</td><td><a href="https://www.buscalibre.com.co/libro-46-cartas-estoicas-para-los-dias-dificiles/9798191042855/p/68821327" target="_blank">Buscalibre</a></td></tr>
+      <tr><td>El camino del hombre superior — David Deida</td><td>$68.919</td><td><a href="https://www.buscalibre.com.co/libro-el-camino-del-hombre-superior-guia-espiritual-edicion-20-aniversario-los-desafios-del-amor-y-del-deseo-sexual-en-el-hombre-de-hoy/9788484458364/p/53003366" target="_blank">Buscalibre</a></td></tr>
+      <tr><td>Nunca terminar — David Goggins</td><td>$81.192</td><td><a href="https://www.buscalibre.com.co/libro-nunca-terminar-desencadena-tu-mente-y-gana-la-guerra-interior/9781544534701/p/54557120" target="_blank">Buscalibre</a></td></tr>
+      <tr><td>Las intermitencias de la muerte — Saramago</td><td>$33.800</td><td><a href="https://www.buscalibre.com.co/libro-las-intermitencias-de-la-muerte/9789588940526/p/47420583" target="_blank">Buscalibre</a></td></tr>
+      <tr><td>Analectas — Confucio</td><td>$32.108</td><td><a href="https://www.buscalibre.com.co/libro-las-analectas/9786287820005/p/64473837" target="_blank">Buscalibre</a></td></tr>
+      <tr><td>El príncipe — Maquiavelo</td><td>$22.875</td><td><a href="https://www.buscalibre.com.co/libro-el-principe/9789585393806/p/54334069" target="_blank">Buscalibre</a></td></tr>
+      <tr><td>No te creas todo lo que piensas — Nguyen</td><td>$38.350</td><td><a href="https://www.buscalibre.com.co/libro-no-te-creas-todo-lo-que-piensas/9786287794146/p/64254330" target="_blank">Buscalibre</a></td></tr>
+      <tr><td>72 prácticas estoicas</td><td>$67.449</td><td><a href="https://www.buscalibre.com.co/libro-72-practicas-estoicas-guia-practica-de-estoicismo-para-pensar-con-claridad-y-sufrir-menos/9798247514367/p/67371277" target="_blank">Buscalibre</a></td></tr>
+      <tr><td>El arte de cuidar a tu niño interior — Thich Nhat Hanh</td><td>$59.500</td><td><a href="https://www.buscalibre.com.co/libro-el-arte-de-cuidar-a-tu-nino-interior-reencontrarse-con-uno-mismo/9788449333309/p/48175086" target="_blank">Buscalibre</a></td></tr>
+      <tr><td>La quietud es la clave — Ryan Holiday</td><td>$57.198</td><td><a href="https://www.buscalibre.com.co/libro-la-quietud-es-la-clave/9786075276441/p/52376073" target="_blank">Buscalibre</a></td></tr>
+      <tr><td>Ingeniería interior — Sadhguru</td><td>$60.244</td><td><a href="https://www.buscalibre.com.co/libro-ingenieria-interior/9788484457435/p/50713827" target="_blank">Buscalibre</a></td></tr>
+      <tr><td>La liberación del alma — Michael A. Singer</td><td>$57.716</td><td><a href="https://www.buscalibre.com.co/libro-la-liberacion-del-alma/9788484455110/p/39471334" target="_blank">Buscalibre</a></td></tr>
+      <tr><td>Comunicación y poder — Manuel Castells <span class="chip warn">no listado</span></td><td>—</td><td><a href="https://www.buscalibre.com.co/libros/search?q=Comunicaci%C3%B3n+y+poder+Castells" target="_blank">Buscar</a></td></tr>
+      <tr><td>La dependencia — Sayaka Murata <span class="chip warn">no listado</span></td><td>—</td><td><a href="https://www.buscalibre.com.co/libros/search?q=Sayaka+Murata" target="_blank">Buscar</a> · <a href="https://www.panamericana.com.co/sayaka-murata?_q=sayaka-murata&amp;map=ft" target="_blank">Panamericana</a></td></tr>
+    </tbody>
+  </table>
+
+  <details style="margin-top:18px">
+    <summary>Los demás que no están: buscar precio en Buscalibre</summary>
+    <p class="lead" style="margin:10px 0 6px;font-size:13px">Los títulos que no aparecen en la tabla se buscan por título en Buscalibre, sin precio fijo porque cambia por edición y disponibilidad.</p>
+    <ul id="extraList" style="font-size:13.5px;line-height:1.7;color:#a9bbcd"></ul>
+  </details>
+</section>
+
+</main>
+
+<footer>
+  <b>Maquiavelo</b> · catálogo de lectura. Fuente en vivo: catálogo BibloRed (catalogo.biblored.gov.co), filtro de sede Virgilio Barco. Precios Buscalibre Colombia al 09/12/2026.
+  <br>Progreso y última sincronización guardados localmente en este navegador. No se envía nada a ningún servidor propio.
+</footer>
+
+<div class="vigia" id="vigia">
+  <button class="vigia-btn" id="vigiaBtn" aria-expanded="false" aria-controls="vigiaPanel">
+    <span class="vdot" id="vdot"></span><span id="vtxt">Vigía: comprobando…</span>
+  </button>
+  <div class="vigia-panel" id="vigiaPanel" hidden>
+    <div class="vhead">Autocontrol no interactivo</div>
+    <div class="vsub" id="vsum">—</div>
+    <div class="vlist" id="vlist"></div>
+    <p id="via" hidden></p>
+    <div class="vfoot">Revisa la pantalla y los datos, reconfirma una muestra contra BibloRed, corrige lo que cambió y reintenta la sincronización si se cae la red. No es un chat: solo informa y actúa.</div>
+  </div>
+</div>
+
+<button id="maqBtn" aria-controls="maqPanel" aria-expanded="false">
+  <img class="maq-face" alt="Retrato de Maquiavelo">
+  <b>Maquiavelo</b>
+</button>
+
+<aside id="maqPanel" aria-label="Maquiavelo, consejero de lectura">
+  <div class="maq-head">
+    <img class="maq-face" alt="Retrato de Maquiavelo">
+    <div>
+      <div class="nm">Maquiavelo</div>
+      <div class="st">consejero de lectura · responde como el florentino</div>
+    </div>
+    <button class="maq-close" id="maqClose" aria-label="Cerrar">&times;</button>
+  </div>
+  <div class="maq-body">
+    <div class="ia-chips">
+      <button type="button" data-p="Recomiéndame 5 libros parecidos a lo que estoy leyendo.">Recomiéndame según mi lectura</button>
+      <button type="button" data-p="¿Qué libros del catálogo están disponibles ahora en la Virgilio Barco?">Qué hay disponible</button>
+      <button type="button" data-p="Busca en la Virgilio Barco y en Merlín un libro que me dure un fin de semana.">Algo corto para el fin de semana</button>
+    </div>
+    <div class="ia-chat" id="iaChat"></div>
+    <form class="ia-form" id="iaForm">
+      <input id="iaQ" placeholder="Pregúntale a Maquiavelo…" aria-label="Pregunta a Maquiavelo">
+      <button type="submit">Preguntar</button>
+    </form>
+    <div class="maq-tabs" id="maqTabs">
+      <button type="button" data-tab="libros">Libros</button>
+      <button type="button" data-tab="milectura">Mi lectura</button>
+      <button type="button" data-tab="comprar">Comprar</button>
+    </div>
+    <p class="maq-hint">La disponibilidad y los precios salen del catálogo de BibloRed y de la tienda de Merlín; el modelo solo aconseja.</p>
+  </div>
+</aside>
+
+<script>
+/* ===================== CLAVE DE ACCESO ===================== */
+(function(){
+  const KEY_OK = "pl-ok";
+  const hash = s => { let h = 7; for (const ch of s) h = (Math.imul(h,31) + ch.charCodeAt(0)) | 0; return h === 273708813; };
+  const gate = document.getElementById("gate");
+  const err  = document.getElementById("err");
+  function open(){ document.body.classList.remove("locked"); localStorage.setItem(KEY_OK,"1"); }
+  if (localStorage.getItem(KEY_OK) === "1") open();
+  document.getElementById("gateForm").addEventListener("submit", e=>{
+    e.preventDefault();
+    const v = document.getElementById("pass").value.trim();
+    if (hash(v)) { err.textContent=""; open(); }
+    else {
+      err.textContent = "Clave incorrecta.";
+      gate.querySelector(".gate-card").classList.add("shake");
+      setTimeout(()=>gate.querySelector(".gate-card").classList.remove("shake"), 320);
+      document.getElementById("pass").select();
+    }
+  });
+  document.getElementById("salir").addEventListener("click", ()=>{
+    localStorage.removeItem(KEY_OK);
+    document.body.classList.add("locked");
+    document.getElementById("pass").value = "";
+    document.getElementById("pass").focus();
+  });
+})();
+
+/* ===================== DATOS / SINCRONIZACIÓN ===================== */
+const API = "https://catalogo.biblored.gov.co/api";
+const norm = s => (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+
+const DATA = [
+  {id:"tartaros",   q:"El desierto de los tartaros Buzzati",      any:["desierto de los tartaros"],        none:[], t:"El desierto de los tártaros", a:"Dino Buzzati", c:"Existencial", r:"Un oficial espera toda la vida un ataque que nunca llega, en una fortaleza que se traga el tiempo."},
+  {id:"ivanilich",  q:"La muerte de Ivan Ilich Tolstoi",          any:["muerte de ivan ilich"],            none:[], t:"La muerte de Iván Ilich", a:"León Tolstói", c:"Existencial", r:"Un juez descubre al enfermar que vivió una vida correcta y vacía. La muerte como examen final."},
+  {id:"intermit",   q:"Las intermitencias de la muerte Saramago", any:["intermitencias de la muerte"],     none:[], t:"Las intermitencias de la muerte", a:"José Saramago", c:"Existencial", r:"En un país la gente deja de morir, y el caos empieza cuando la muerte decide volver a trabajar."},
+  {id:"dependencia",q:"La dependencia Sayaka Murata",             any:["dependencia"],                     none:["teoria y practica"], t:"La dependencia", a:"Sayaka Murata", c:"Existencial", r:"Una mujer que solo existe a través de lo que los demás opinan de ella intenta aprender a querer."},
+  {id:"arena",      q:"La mujer de la arena Kobo Abe",            any:["mujer de la arena"],               none:[], t:"La mujer de la arena", a:"Kōbō Abe", c:"Existencial", r:"Un entomólogo queda atrapado en un pueblo de arena y descubre que la libertad también se erosiona."},
+
+  {id:"nopiens",    q:"No te creas todo lo que piensas Joseph Nguyen", any:["no te creas todo"],           none:[], t:"No te creas todo lo que piensas", a:"Joseph Nguyen", c:"Interior", r:"Por qué el sufrimiento nace del pensamiento y cómo salir de él sin pelear contra la mente."},
+  {id:"72prac",     q:"72 practicas estoicas",                    any:["72 practicas"],                    none:[], t:"72 prácticas estoicas", a:"(antología)", c:"Interior", r:"Setenta y dos ejercicios breves para pensar con claridad y sufrir menos, uno por día."},
+  {id:"nino",       q:"El arte de cuidar a tu nino interior Thich Nhat Hanh", any:["cuidar a tu nino"],    none:[], t:"El arte de cuidar a tu niño interior", a:"Thich Nhat Hanh", c:"Interior", r:"Meditaciones para reconciliarse con la infancia y sanar las heridas que siguen decidiendo por ti."},
+  {id:"quietud",    q:"La quietud es la clave Ryan Holiday",      any:["quietud es la clave"],             none:[], t:"La quietud es la clave", a:"Ryan Holiday", c:"Interior", r:"Manual estoico para recuperar calma y concentración en un mundo que interrumpe todo el tiempo."},
+  {id:"ingenieria", q:"Ingenieria interior Sadhguru",             any:["ingenieria interior"],             none:[], t:"Ingeniería interior", a:"Sadhguru", c:"Interior", r:"Un yogui explica cómo construir el propio cuerpo y la propia mente con intención y no por accidente."},
+  {id:"sutra",      q:"El sutra del diamante Osho",               any:["sutra del diamante"],              none:[], t:"El sutra del diamante", a:"Osho", c:"Interior", r:"Comentario del sutra budista que desmonta toda idea fija para dejar solo el presente."},
+  {id:"liberacion", q:"La liberacion del alma Michael Singer",    any:["liberacion del alma"],             none:["practica de la"], t:"La liberación del alma", a:"Michael A. Singer", c:"Interior", r:"Dejar de resistirse a lo que la vida trae y dejar de llamar «yo» a la voz que juzga."},
+
+  {id:"principe",   q:"El principe Nicolas Maquiavelo",           any:["principe"],                        none:["analisis","harry","charco","abderraman","omeya","mandragora","estado moderno","conducta de los poderosos"], t:"El príncipe", a:"Nicolás Maquiavelo", c:"Poder", r:"Cómo se toma y cómo se conserva el poder: el libro que separó la política de la moral."},
+  {id:"eichmann",   q:"Eichmann en Jerusalen Hannah Arendt",      any:["eichmann"],                        none:["angeles"], t:"Eichmann en Jerusalén", a:"Hannah Arendt", c:"Poder", r:"Un burócrata del exterminio y la banalidad del mal: obedecer también puede ser un crimen."},
+  {id:"politica",   q:"Politica Aristoteles",                     any:["politica"],                        none:["comunicacion","cine","economia","democracia","medios","tendencias","cultural","publica","esfera"], t:"Política", a:"Aristóteles", c:"Poder", r:"El tratado que define al ser humano como animal político y a la ciudad como su forma natural."},
+  {id:"castells",   q:"Comunicacion y poder Manuel Castells",     any:["comunicacion y poder"],            none:[], t:"Comunicación y poder", a:"Manuel Castells", c:"Poder", r:"El poder hoy se disputa en las redes de comunicación: quien fija el relato fija la agenda."},
+  {id:"48leyes",    q:"Las 48 leyes del poder Robert Greene",     any:["48 leyes","48 laws","33 strategies"], none:[], t:"Las 48 leyes del poder", a:"Robert Greene", c:"Poder", r:"Cuarenta y ocho reglas frías, con casos históricos, sobre cómo se gana y se pierde el poder."},
+  {id:"weber",      q:"Economia y sociedad Max Weber",            any:["economia y sociedad"],             none:[], t:"Economía y sociedad", a:"Max Weber", c:"Poder", r:"La obra que explica la dominación, la burocracia y el Estado moderno como tipos ideales."},
+  {id:"lear",       q:"El rey Lear William Shakespeare",          any:["rey lear"],                        none:["analisis","cuentos","otelo","shakespeare cuenta"], t:"El rey Lear", a:"William Shakespeare", c:"Poder", r:"Un rey reparte el reino según las palabras de sus hijas y descubre tarde quién lo amaba de verdad."},
+  {id:"analectas",  q:"Analectas Confucio",                       any:["analectas"],                       none:["antropofagicas"], t:"Analectas", a:"Confucio", c:"Poder", r:"Diálogos breves sobre virtud, jerarquía y autodominio: la ética que ordenó China."},
+  {id:"suntzu",     q:"El arte de la guerra Sun Tzu",             any:["arte de la guerra","art of war"],  none:["deadpool","grogro","sabiduria de"], t:"El arte de la guerra", a:"Sun Tzu", c:"Poder", r:"La estrategia en aforismos: vencer sin pelear y conocer al enemigo como a uno mismo."},
+  {id:"o1984",      q:"1984 George Orwell",                       any:["1984"],                            none:["1947","ballena","revolucion cultural"], t:"1984", a:"George Orwell", c:"Distopía", r:"Un régimen que reescribe el pasado y controla el lenguaje: el mapa de todos los autoritarismos."},
+  {id:"rebelion",   q:"Rebelion en la granja George Orwell",      any:["rebelion en la granja"],           none:[], t:"Rebelión en la granja", a:"George Orwell", c:"Distopía", r:"Los animales toman la granja y la revolución termina en tiranía con otro nombre."},
+  {id:"leviatan",   q:"Leviatan Thomas Hobbes",                   any:["leviatan","estado, el"],           none:["contra el","incidente"], t:"Leviatán", a:"Thomas Hobbes", c:"Poder", r:"Sin ley, la vida es una guerra de todos contra todos; el Estado nace de ese miedo."},
+
+  {id:"extranjero", q:"El extranjero Albert Camus",               any:["extranjero"],                      none:["analisis","sartre"], t:"El extranjero", a:"Albert Camus", c:"Existencial", r:"Un hombre que no finge sentimientos comete un crimen y la sociedad lo condena por su indiferencia."},
+  {id:"sofia",      q:"El mundo de Sofia Jostein Gaarder",        any:["mundo de sofia"],                  none:[], t:"El mundo de Sofía", a:"Jostein Gaarder", c:"Filosofía", r:"Una novela para recorrer la historia de la filosofía desde sus preguntas, no desde las fechas."},
+  {id:"moscas",     q:"El senor de las moscas William Golding",   any:["senor de las moscas"],             none:[], t:"El señor de las moscas", a:"William Golding", c:"Distopía", r:"Unos niños solos en una isla reconstruyen la violencia que decían haber dejado atrás."},
+
+  {id:"noches",     q:"Noches blancas Dostoievski",               any:["noches blancas"],                  none:[], t:"Noches blancas", a:"Fiódor Dostoievski", c:"Clásicos", r:"Un soñador vive cuatro noches de amor que no le pertenecen y vuelve a su soledad."},
+  {id:"bovary",     q:"Madame Bovary Gustave Flaubert",           any:["madame bovary"],                   none:["analisis","orgia","grabacion"], t:"Madame Bovary", a:"Gustave Flaubert", c:"Clásicos", r:"Emma busca en el adulterio y en las deudas la vida que las novelas le prometieron."},
+  {id:"gatsby",     q:"El gran Gatsby Fitzgerald",                any:["gran gatsby"],                     none:[], t:"El gran Gatsby", a:"F. Scott Fitzgerald", c:"Clásicos", r:"Un hombre rico inventa un pasado para recuperar un amor que nunca fue suyo."},
+  {id:"viejo",      q:"El viejo y el mar Hemingway",              any:["viejo y el mar"],                  none:["analisis","grabacion"], t:"El viejo y el mar", a:"Ernest Hemingway", c:"Clásicos", r:"Un pescador vence al pez más grande de su vida para perderlo en la vuelta: dignidad sin premio."},
+  {id:"kundera",    q:"La insoportable levedad del ser Kundera",  any:["levedad del ser"],                 none:[], t:"La insoportable levedad del ser", a:"Milan Kundera", c:"Clásicos", r:"Amor, política y azar en Praga: la vida como algo que no se repite para corregirse."},
+
+  {id:"demian",     q:"Demian Hermann Hesse",                     any:["demian"],                          none:[], t:"Demian", a:"Hermann Hesse", c:"Novela s. XX", r:"Un joven busca su propia ley interior frente al mundo cómodo y aprobado de su familia."},
+  {id:"macondo",    q:"Cien anos de soledad",                     any:["cien anos de soledad"],            none:["analisis"], t:"Cien años de soledad", a:"Gabriel García Márquez", c:"Novela s. XX", r:"Siete generaciones de los Buendía repiten sus nombres, sus guerras y sus soledades."},
+  {id:"dalloway",   q:"La senora Dalloway Virginia Woolf",        any:["dalloway"],                        none:[], t:"La señora Dalloway", a:"Virginia Woolf", c:"Novela s. XX", r:"Un día en Londres basta para mostrar una vida entera: el tiempo y la conciencia como materia."},
+  {id:"frank",      q:"Frankenstein Mary Shelley",                any:["frankenstein"],                    none:["diario secreto","activity","bravura"], t:"Frankenstein", a:"Mary Shelley", c:"Novela s. XX", r:"El creador abandona a su criatura, y el abandono es lo que produce al monstruo."},
+  {id:"centeno",    q:"El guardian entre el centeno",             any:["centeno"],                         none:["senda del perdedor"], t:"El guardián entre el centeno", a:"J. D. Salinger", c:"Novela s. XX", r:"Holden vaga por Nueva York con la rabia de quien ya no puede creer en los adultos."},
+
+  {id:"46cartas",   q:"46 cartas estoicas",                       any:["46 carta"],                        none:[], t:"46 cartas estoicas", a:"(antología)", c:"Interior", r:"Cartas breves para los días difíciles: lo que depende de ti y lo que no."},
+  {id:"deida",      q:"El camino del hombre superior David Deida", any:["hombre superior"],                none:[], t:"El camino del hombre superior", a:"David Deida", c:"Interior", r:"Guía espiritual sobre el deseo, el amor y el propósito en el hombre contemporáneo."},
+  {id:"goggins",    q:"Nunca terminar David Goggins",             any:["nunca terminar"],                  none:[], t:"Nunca terminar", a:"David Goggins", c:"Interior", r:"El relato brutal de cómo la disciplina se construye a base de incomodidad deliberada."},
+
+  /* ---------- reels de Instagram (dic. 2026) ---------- */
+  {id:"igio",       q:"Quien eres tu y que haces aqui Jesus Yanes", any:["quien eres tu y que haces"],    none:[], t:"¿Quién eres tú y qué haces aquí?", a:"Jesús Yanes", c:"Metafísica", r:"Preguntas incómodas sobre identidad, hábitos y el papel que crees tener en tu propia vida."},
+  {id:"codigopoder", q:"Codigo poder",                            any:["codigo poder"],                    none:[], t:"Código poder", a:"(sin autor en cubierta)", c:"Finanzas", r:"Un código de reglas sobre dinero, poder y cómo se mueve la gente que ya lo tiene."},
+  {id:"controle",   q:"Controle su destino Anthony Robbins",      any:["controle su destino"],             none:[], t:"Controle su destino", a:"Anthony Robbins", c:"Crecimiento", r:"Programación neurolingüística aplicada a metas: cómo cambiar el estado de ánimo y el foco."},
+  {id:"cienciafel", q:"La ciencia de la felicidad",               any:["ciencia de la felicidad"],         none:[], t:"La ciencia de la felicidad", a:"(sin autor en cubierta)", c:"Crecimiento", r:"Qué dice la investigación sobre los hábitos, vínculos y decisiones que sí producen bienestar."},
+  {id:"pedro",      q:"Pedro y la magia del pensamiento",         any:["pedro y la magia"],                none:[], t:"Pedro y la magia del pensamiento", a:"(sin autor en cubierta)", c:"Metafísica", r:"Una fábula sobre cómo las creencias dirigen las decisiones y, con ellas, los resultados."},
+  {id:"portal11",   q:"Portal 11:11 Florence Scovel Shinn",       any:["portal 11"],                       none:[], t:"Portal 11:11", a:"Florence Scovel Shinn", c:"Metafísica", r:"Afirmaciones y visualización como método espiritual para cambiar la propia suerte."},
+  {id:"tusordenes", q:"Tus ordenes Neville Goddard",              any:["tus ordenes"],                     none:[], t:"Tus órdenes", a:"Neville Goddard", c:"Metafísica", r:"Imaginación y palabra como órdenes que el inconsciente termina ejecutando."},
+
+  {id:"deepwork",   q:"Deep Work Cal Newport",                    any:["deep work"],                       none:[], t:"Deep Work", a:"Cal Newport", c:"Productividad", r:"Trabajo profundo sin distracciones: la habilidad escasa que separa a quien produce de quien reacciona."},
+  {id:"12reglas",   q:"12 reglas para vivir Jordan Peterson",     any:["12 reglas"],                       none:[], t:"12 reglas para vivir", a:"Jordan Peterson", c:"Crecimiento", r:"Doce mandatos prácticos sobre orden, responsabilidad y sentido personal."},
+  {id:"cartaseno",  q:"Cartas de un estoico Seneca",              any:["cartas de un estoico","cartas a lucilio"], none:["bilingue"], t:"Cartas de un estoico", a:"Séneca", c:"Estoicismo", r:"Cartas a un amigo sobre el tiempo, la muerte y la libertad interior."},
+  {id:"montecristo",q:"El conde de Montecristo Alejandro Dumas",  any:["conde de montecristo"],            none:["adaptacion","infantil","juvenil"], t:"El conde de Montecristo", a:"Alejandro Dumas", c:"Clásicos", r:"Una venganza perfecta, paciente y costosa: el poder de esperar veinte años."},
+
+  {id:"ganajuego",  q:"Gana el juego del dinero",                 any:["gana el juego"],                   none:[], t:"Gana el juego del dinero", a:"(sin autor en cubierta)", c:"Finanzas", r:"Reglas simples de ahorro, deuda e inversión para quien empieza de cero."},
+  {id:"psicodinero",q:"La psicologia del dinero Morgan Housel",   any:["psicologia del dinero"],           none:[], t:"La psicología del dinero", a:"Morgan Housel", c:"Finanzas", r:"Por qué el dinero se comporta como la gente y no como las matemáticas."},
+  {id:"dinerorob",  q:"Dinero domina el juego Tony Robbins",      any:["domina el juego"],                 none:[], t:"Dinero: domina el juego", a:"Tony Robbins", c:"Finanzas", r:"Plan de ingresos, ahorro e inversión, con entrevistas a grandes inversores."},
+  {id:"mentemill",  q:"Los secretos de la mente millonaria T. Harv Eker", any:["mente millonaria"],        none:[], t:"Los secretos de la mente millonaria", a:"T. Harv Eker", c:"Finanzas", r:"Cómo los patrones aprendidos en la infancia deciden cuánto dinero toleras tener."},
+  {id:"ramsey",     q:"La transformacion total de su dinero Dave Ramsey", any:["transformacion total de su dinero"], none:[], t:"La transformación total de su dinero", a:"Dave Ramsey", c:"Finanzas", r:"Método de siete pasos para salir de deudas y ordenar el presupuesto familiar."},
+  {id:"inversor",   q:"El inversor inteligente Benjamin Graham",  any:["inversor inteligente"],            none:[], t:"El inversor inteligente", a:"Benjamin Graham", c:"Finanzas", r:"El clásico del valor intrínseco y el margen de seguridad: no confundir precio con valor."},
+  {id:"padrerico",  q:"Padre rico padre pobre Robert Kiyosaki",   any:["padre rico"],                      none:[], t:"Padre rico, padre pobre", a:"Robert Kiyosaki", c:"Finanzas", r:"Activos frente a pasivos, y por qué la casa en la que vives no es una inversión."},
+  {id:"millonariop",q:"El millonario de la puerta de al lado Stanley", any:["millonario de la puerta"],    none:[], t:"El millonario de la puerta de al lado", a:"Thomas J. Stanley", c:"Finanzas", r:"Retrato real de los ricos: austeros, invisibles y sin apuro por aparentar."},
+  {id:"piensyhagase",q:"Piense y hagase rico Napoleon Hill",      any:["piense y hagase rico"],            none:[], t:"Piense y hágase rico", a:"Napoleon Hill", c:"Finanzas", r:"El deseo definido como método: el clásico del pensamiento positivo aplicado a la riqueza."},
+
+  {id:"subconsciente",q:"El poder de tu mente subconsciente Joseph Murphy", any:["mente subconsciente"],    none:[], t:"El poder de tu mente subconsciente", a:"Joseph Murphy", c:"Metafísica", r:"Oración y visualización para reprogramar las creencias del inconsciente."},
+  {id:"juegoganar", q:"El juego de ganar dinero P. T. Barnum",    any:["juego de ganar dinero"],           none:[], t:"El juego de ganar dinero", a:"P. T. Barnum", c:"Finanzas", r:"Reglas de un showman del siglo XIX sobre atención, oferta y ventas."},
+  {id:"lounico",    q:"Lo unico Gary Keller",                     any:["lo unico"],                        none:["pequeno cerdo","cerdito","hijo unico"], t:"Lo único", a:"Gary Keller y Jay Papasan", c:"Productividad", r:"Una sola prioridad por vez: cómo hacer menos para lograr lo que de verdad importa."},
+  {id:"hasnacido",  q:"Has nacido para esto Ryan Holiday",        any:["has nacido para esto"],            none:[], t:"Has nacido para esto", a:"George Raveling y Ryan Holiday", c:"Crecimiento", r:"La biografía del entrenador que formó equipos desde la incomodidad y la constancia."},
+
+  {id:"androides",  q:"Suenan los androides con ovejas electricas Philip Dick", any:["suenan los androides","blade runner"], none:[], t:"¿Sueñan los androides con ovejas eléctricas?", a:"Philip K. Dick", c:"Distopía", r:"Cazar androides en una Tierra moribunda: qué es humano cuando la empatía se puede medir."},
+  {id:"ceguera",    q:"Ensayo sobre la ceguera Saramago",         any:["ensayo sobre la ceguera"],         none:[], t:"Ensayo sobre la ceguera", a:"José Saramago", c:"Distopía", r:"Una ciudad pierde la vista y muestra la civilización desnuda en cuarenta y ocho horas."},
+  {id:"ultimascosas",q:"El pais de las ultimas cosas Paul Auster", any:["pais de las ultimas cosas"],      none:[], t:"El país de las últimas cosas", a:"Paul Auster", c:"Distopía", r:"Un mundo que se deshace y una mujer que busca a su hermano antes del final."},
+  {id:"nuncaaband", q:"Nunca me abandones Kazuo Ishiguro",        any:["nunca me abandones"],              none:[], t:"Nunca me abandones", a:"Kazuo Ishiguro", c:"Distopía", r:"Alumnos criados para donar órganos: la ternura dentro de un sistema que usa personas."},
+  {id:"sinsonte",   q:"Sinsonte Walter Tevis",                    any:["sinsonte"],                        none:[], t:"Sinsonte", a:"Walter Tevis", c:"Distopía", r:"Un futuro que prohibió leer y olvidó cómo pensar, contado por el último que aprende."},
+
+  {id:"ninodesastre",q:"El nino que dejo de ser un desastre",     any:["dejo de ser un desastre"],         none:[], t:"El niño que dejó de ser un desastre", a:"(sin autor en cubierta)", c:"Productividad", r:"Cómo ordenar un cuarto, un calendario y una cabeza que no paran."},
+  {id:"pychyl",     q:"La solucion a la procrastinacion Timothy Pychyl", any:["solucion a la procrastinacion"], none:[], t:"La solución a la procrastinación", a:"Timothy A. Pychyl", c:"Productividad", r:"La procrastinación no es pereza: es una forma de escapar de emociones incómodas."},
+  {id:"ganatiempo", q:"Gana tiempo gana vida Gema Garcia",        any:["gana tiempo"],                     none:[], t:"Gana tiempo, gana vida", a:"Gema García", c:"Productividad", r:"Métodos concretos de organización para recuperar horas del día."},
+  {id:"hyperfocus", q:"Hyperfocus Chris Bailey",                  any:["hyperfocus"],                      none:[], t:"Hyperfocus", a:"Chris Bailey", c:"Productividad", r:"Alternar concentración profunda y dispersión intencional para administrar la atención."},
+
+  {id:"siddhartha", q:"Siddhartha Hermann Hesse",                 any:["siddhartha"],                      none:["analisis"], t:"Siddhartha", a:"Hermann Hesse", c:"Espiritual", r:"Un joven brahmán busca la iluminación en el río, el deseo y el fracaso."},
+  {id:"oshomuerte", q:"Dialogos con el senor de la muerte Osho",  any:["senor de la muerte"],              none:[], t:"Diálogos con el Señor de la Muerte", a:"Osho", c:"Espiritual", r:"Comentario de las preguntas de la muerte en la tradición india: vivir sin miedo."},
+  {id:"hombrecero", q:"El hombre cero David Deida",               any:["hombre cero"],                     none:[], t:"El hombre cero", a:"David Deida", c:"Espiritual", r:"El vacío como punto de partida: propósito sin necesidad de aprobación ajena."},
+  {id:"yogui",      q:"Autobiografia de un yogui Yogananda",      any:["autobiografia de un yogui"],       none:[], t:"Autobiografía de un yogui", a:"Paramahansa Yogananda", c:"Espiritual", r:"El relato clásico del yoga entre maestros, milagros y disciplina, de India a Occidente."},
+  {id:"bodisatva",  q:"La practica del bodisatva Shantideva",     any:["practica del bodisatva"],          none:[], t:"La práctica del bodisatva", a:"Shantideva", c:"Espiritual", r:"Guía del siglo VIII para entrenar la mente, la paciencia y la compasión."},
+  {id:"weiss",      q:"Muchas vidas muchos maestros Brian Weiss", any:["muchas vidas"],                    none:[], t:"Muchas vidas, muchos maestros", a:"Brian Weiss", c:"Espiritual", r:"Un psiquiatra relata regresiones a vidas pasadas y su efecto en la sanación."},
+  {id:"sentirsoltar",q:"Sentir soltar sanar",                     any:["sentir, soltar","sentir soltar"],  none:[], t:"Sentir, soltar, sanar", a:"(sin autor en cubierta)", c:"Espiritual", r:"Ejercicios para nombrar lo que se siente y dejar de cargarlo."},
+  {id:"bhagavad",   q:"Bhagavad Gita",                            any:["bhagavad"],                        none:["infantil","juvenil"], t:"Bhagavad Gita", a:"(anónimo)", c:"Espiritual", r:"El diálogo entre Arjuna y Krishna: deber, acción desinteresada y guerra interior."},
+  {id:"jalics",     q:"Ejercicios de contemplacion Franz Jalics", any:["ejercicios de contemplacion"],     none:[], t:"Ejercicios de contemplación", a:"Franz Jalics", c:"Espiritual", r:"Método cristiano de oración contemplativa, explicado paso a paso."},
+
+  {id:"quetedetiene",q:"Que te detiene Timothy Clark",            any:["que te detiene"],                  none:[], t:"¿Qué te detiene?", a:"Timothy R. Clark", c:"Crecimiento", r:"El miedo a la incomodidad como freno: seguridad psicológica y valor para hablar."},
+  {id:"taylorswift",q:"No existe nada igual Taylor Swift",        any:["no existe nada igual"],            none:[], t:"No existe nada igual", a:"(estrategia detrás de Taylor Swift)", c:"Crecimiento", r:"La estrategia de Taylor Swift: control del relato, comunidad y trabajo constante."},
+  {id:"codigovend", q:"El codigo secreto del vendedor",           any:["codigo secreto del vendedor"],     none:[], t:"El código secreto del vendedor", a:"(sin autor en cubierta)", c:"Finanzas", r:"Técnicas de venta y cierre contadas como códigos que se pueden copiar."},
+
+  {id:"sufrimiento",q:"Como transformar el sufrimiento en felicidad", any:["transformar el sufrimiento"],   none:[], t:"Cómo transformar el sufrimiento en felicidad", a:"(sin autor en cubierta)", c:"Espiritual", r:"Prácticas budistas para mirar el dolor sin huir y convertirlo en aprendizaje."},
+  {id:"sabiduria",  q:"La liberacion de la sabiduria",            any:["liberacion de la sabiduria"],      none:[], t:"La liberación de la sabiduría", a:"(sin autor en cubierta)", c:"Espiritual", r:"Textos de sabiduría oriental sobre soltar el control y ver con claridad."},
+  {id:"ahora",      q:"El poder del ahora Eckhart Tolle",         any:["poder del ahora"],                 none:[], t:"El poder del ahora", a:"Eckhart Tolle", c:"Espiritual", r:"Detectar el ruido mental y volver al único lugar donde se vive: este instante."}
+];
+
+/* ---------- filtro de autor (evita homónimos en el catálogo) ---------- */
+const AUT = {
+  tartaros:"buzzati", ivanilich:"tolstoi", intermit:"saramago", dependencia:"murata", arena:"abe,",
+  nopiens:"nguyen", nino:"nhat hanh", quietud:"holiday", ingenieria:"sadhguru", sutra:"osho", liberacion:"singer",
+  principe:"machiavelli|maquiavelo", eichmann:"arendt", politica:"aristoteles", castells:"castells", "48leyes":"greene",
+  weber:"weber", lear:"shakespeare", suntzu:"sun tzu|sunzi", o1984:"orwell", rebelion:"orwell", leviatan:"hobbes",
+  extranjero:"camus", sofia:"gaarder", moscas:"golding", noches:"dostoievski|dostoyevski", bovary:"flaubert",
+  gatsby:"fitzgerald", viejo:"hemingway", kundera:"kundera", demian:"hesse", macondo:"garcia marquez",
+  dalloway:"woolf", frank:"shelley", centeno:"salinger", deida:"deida", goggins:"goggins",
+  igio:"yanes", controle:"robbins", portal11:"scovel|shinn", tusordenes:"goddard", deepwork:"newport",
+  "12reglas":"peterson", cartaseno:"seneca", montecristo:"dumas", psicodinero:"housel", dinerorob:"robbins",
+  mentemill:"eker", ramsey:"ramsey", inversor:"graham", padrerico:"kiyosaki", millonariop:"stanley",
+  piensyhagase:"hill", subconsciente:"murphy", juegoganar:"barnum", lounico:"keller", hasnacido:"holiday|raveling",
+  androides:"dick", ceguera:"saramago", ultimascosas:"auster", nuncaaband:"ishiguro", sinsonte:"tevis",
+  pychyl:"pychyl", ganatiempo:"garcia", hyperfocus:"bailey", siddhartha:"hesse", oshomuerte:"osho",
+  hombrecero:"deida", yogui:"yogananda", bodisatva:"shantideva", weiss:"weiss", jalics:"jalics",
+  quetedetiene:"clark", ahora:"tolle"
+};
+
+/* ---------- estado ---------- */
+const CACHE = "pl-biblored-v2";
+const PROG  = "pl-progreso-v1";
+let STATE = {};        // id -> {s, dates:[], topo:[]}
+
+/* Instantánea de respaldo: se rellena con scripts/sync_biblored.py --inject.
+   Sirve para que la página muestre datos reales aunque el catálogo bloquee el navegador. */
+/* SEED:INICIO */
+const SEED = {"ts":1797280254175,"counts":{"disp":22,"loan":14,"none":51,"reserved":0,"transit":1},"items":{"tartaros":{"s":"loan","topo":[],"date":"29/12/2026 00:00:00","n":0,"acervo":"","loc":{}},"ivanilich":{"s":"loan","topo":[],"date":"29/12/2026 00:00:00","n":0,"acervo":"","loc":{}},"intermit":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"dependencia":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"arena":{"s":"disp","topo":["A-N ABEM1"],"date":"03/11/2026 00:00:00","n":1,"acervo":"132372","loc":{"General":1}},"nopiens":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"72prac":{"s":"none"},"nino":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"quietud":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"ingenieria":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"sutra":{"s":"loan","topo":[],"date":"15/12/2026 00:00:00","n":0,"acervo":"","loc":{}},"liberacion":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"principe":{"s":"disp","topo":["320.1","320.1 M16p1","320.1 M16p4","320.1 M16p2"],"date":"15/10/2026 00:00:00","n":14,"acervo":"128820","loc":{"Sonoteca":1,"General":5,"Libro Viajero":8}},"eichmann":{"s":"disp","topo":["940.5318 A73e1"],"date":"","n":1,"acervo":"160870","loc":{"General":1}},"politica":{"s":"disp","topo":["320.01 A74p1","320.01 A74p"],"date":"","n":4,"acervo":"202689","loc":{"General":4}},"castells":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"48leyes":{"s":"loan","topo":[],"date":"29/12/2026 00:00:00","n":0,"acervo":"","loc":{}},"weber":{"s":"disp","topo":["301 W31e"],"date":"","n":1,"acervo":"136340","loc":{"General":1}},"lear":{"s":"disp","topo":["A-T SHAR13","A-T SHAR5","A-T SHAR2","A-T SHAR9"],"date":"","n":5,"acervo":"104152","loc":{"General":5}},"analectas":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"suntzu":{"s":"disp","topo":["355.02 S85a"],"date":"17/06/2025 00:00:00","n":1,"acervo":"186956","loc":{"General":1}},"o1984":{"s":"disp","topo":["A-N ORWM1"],"date":"","n":1,"acervo":"130068","loc":{"General":1}},"rebelion":{"s":"loan","topo":[],"date":"11/03/2026 00:00:00","n":0,"acervo":"","loc":{}},"leviatan":{"s":"disp","topo":["320.1 H61E"],"date":"","n":2,"acervo":"73083","loc":{"General":2}},"extranjero":{"s":"loan","topo":[],"date":"15/12/2026 00:00:00","n":0,"acervo":"","loc":{}},"sofia":{"s":"disp","topo":["A-N GAAM1","A-N GAAM"],"date":"05/01/2027 00:00:00","n":2,"acervo":"167348","loc":{"General":2}},"moscas":{"s":"disp","topo":["A-N GOLS1"],"date":"20/12/2026 00:00:00","n":1,"acervo":"109374","loc":{"General":1}},"noches":{"s":"transit","topo":[],"date":"","n":0,"acervo":"","loc":{}},"bovary":{"s":"disp","topo":["A-N FLAM1","A-N FLAM9","A-N FLAM2","A-N FLAM3"],"date":"21/11/2026 00:00:00","n":4,"acervo":"38752","loc":{"General":4}},"gatsby":{"s":"disp","topo":["A-N FITG6","A-N FITG7"],"date":"26/02/2026 00:00:00","n":2,"acervo":"146701","loc":{"General":2}},"viejo":{"s":"loan","topo":[],"date":"09/08/2025 00:00:00","n":0,"acervo":"","loc":{}},"kundera":{"s":"loan","topo":[],"date":"05/01/2027 00:00:00","n":0,"acervo":"","loc":{}},"demian":{"s":"loan","topo":[],"date":"29/04/2026 00:00:00","n":0,"acervo":"","loc":{}},"macondo":{"s":"disp","topo":["A-N GARC13"],"date":"23/09/2026 00:00:00","n":1,"acervo":"183255","loc":{"General":1}},"dalloway":{"s":"disp","topo":["A-N WOOF3","A-N WOOM"],"date":"29/12/2026 00:00:00","n":2,"acervo":"142634","loc":{"General":2}},"frank":{"s":"disp","topo":["A-N SHEF7","A-N SHEF","A-N SHEF2","A-N SHEF9"],"date":"26/02/2026 00:00:00","n":10,"acervo":"196219","loc":{"General":10}},"centeno":{"s":"loan","topo":[],"date":"01/10/2026 00:00:00","n":0,"acervo":"","loc":{}},"46cartas":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"deida":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"goggins":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"igio":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"codigopoder":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"controle":{"s":"none"},"cienciafel":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"pedro":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"portal11":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"tusordenes":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"deepwork":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"12reglas":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"cartaseno":{"s":"none"},"montecristo":{"s":"disp","topo":["CDS 0031"],"date":"18/12/2026 00:00:00","n":12,"acervo":"105524","loc":{"Sonoteca":12}},"ganajuego":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"psicodinero":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"dinerorob":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"mentemill":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"ramsey":{"s":"none"},"inversor":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"padrerico":{"s":"loan","topo":[],"date":"29/12/2026 00:00:00","n":0,"acervo":"","loc":{}},"millonariop":{"s":"none"},"piensyhagase":{"s":"loan","topo":[],"date":"20/12/2026 00:00:00","n":0,"acervo":"","loc":{}},"subconsciente":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"juegoganar":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"lounico":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"hasnacido":{"s":"none"},"androides":{"s":"disp","topo":["DG AME DICS"],"date":"17/09/2026 00:00:00","n":1,"acervo":"132387","loc":{"Distrito Gráfico":1}},"ceguera":{"s":"disp","topo":["A-N SARE1"],"date":"","n":1,"acervo":"54904","loc":{"General":1}},"ultimascosas":{"s":"disp","topo":["A-N AUSP1"],"date":"","n":1,"acervo":"45259","loc":{"General":1}},"nuncaaband":{"s":"disp","topo":["A-N ISHN"],"date":"20/12/2026 00:00:00","n":1,"acervo":"116520","loc":{"General":1}},"sinsonte":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"ninodesastre":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"pychyl":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"ganatiempo":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"hyperfocus":{"s":"none"},"siddhartha":{"s":"loan","topo":[],"date":"02/05/2026 00:00:00","n":0,"acervo":"","loc":{}},"oshomuerte":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"hombrecero":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"yogui":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"bodisatva":{"s":"none"},"weiss":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"sentirsoltar":{"s":"none"},"bhagavad":{"s":"disp","topo":["294.5924 B41b1","294.5924 B41b","A-P POEM11","181.45 C67y"],"date":"","n":5,"acervo":"206199","loc":{"General":5}},"jalics":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"quetedetiene":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"taylorswift":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"codigovend":{"s":"none"},"sufrimiento":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"sabiduria":{"s":"none","topo":[],"date":"","n":0,"acervo":"","loc":{}},"ahora":{"s":"loan","topo":[],"date":"23/12/2026 00:00:00","n":0,"acervo":"","loc":{}}}};
+/* SEED:FIN */
+
+/* ---------- utilidades ---------- */
+const rid = () => "x" + Math.random().toString(36).slice(2,10);
+const dnum = s => { const m = /(\d{1,2})\/(\d{1,2})\/(\d{4})/.exec(s||""); return m ? +m[3]*10000 + +m[2]*100 + +m[1] : 99999999; };
+const dfmt = s => { const m = /(\d{1,2})\/(\d{1,2})\/(\d{4})/.exec(s||""); return m ? m[1].padStart(2,"0")+"/"+m[2].padStart(2,"0")+"/"+m[3] : "sin fecha"; };
+const info = id => DATA.find(x=>x.id===id);
+
+/* ---------- transporte con proxies ----------
+   BibloRed y Merlín no mandan CORS, así que el navegador no puede llamarlos directo.
+   Se intenta el acceso directo y, si falla, se pasa por un proxy público. */
+const sleep = ms => new Promise(r=>setTimeout(r,ms));
+const PROXY = [
+  {n:"directo",    f:u=>u,                                                          t:12000},
+  {n:"allorigins", f:u=>"https://api.allorigins.win/raw?url="+encodeURIComponent(u), t:30000},
+  {n:"jina",       f:u=>"https://r.jina.ai/"+u,                                      t:45000, h:{"x-respond-with":"text"}}
+];
+let PREF = 0, JINA_LAST = 0, PROXY_FAILS = 0;
+
+async function timedFetch(u, ms, opts){
+  const c = new AbortController();
+  const t = setTimeout(()=>c.abort(), ms);
+  try { return await fetch(u, Object.assign({signal:c.signal}, opts||{})); }
+  finally { clearTimeout(t); }
+}
+async function jinaGate(){
+  const wait = 3200 - (Date.now() - JINA_LAST);
+  if (wait > 0) await sleep(wait);
+  JINA_LAST = Date.now();
+}
+async function probeTransport(){
+  PREF = 0;
+  try {
+    await jsonFetch(`${API}/v2/consulta/pesquisa_geral/probe${Date.now()}?termo_pesquisa=1984&coluna_um=LIVRE&page=1&perPage=1&orderBy=obra&direction=C&fB=4`);
+  } catch(e){ /* jsonFetch ya probó los demás */ }
+}
+
+async function jsonFetch(u){
+  const order = [PREF, ...[0,1,2].filter(i=>i!==PREF)];
+  let last = "sin respuesta";
+  for (const i of order){
+    const P = PROXY[i];
+    if (i === 2) await jinaGate();
+    try {
+      const r = await timedFetch(P.f(u), P.t, P.h ? {headers:P.h} : undefined);
+      if (r.status === 409) return null;                    // sin resultados con ese filtro
+      if (r.status === 408 && i === 1){ last = "allorigins 408"; continue; }  // 409 camuflado o caída
+      if (!r.ok){ last = "HTTP " + r.status; continue; }
+      const txt = await r.text();
+      let j;
+      try { j = JSON.parse(txt); } catch(e){ last = "respuesta no JSON"; continue; }
+      if (j && j.status === 409) return null;               // jina conserva el 409 en el cuerpo
+      if (j && typeof j.contents === "string"){ try { j = JSON.parse(j.contents); } catch(e){ last="contents"; continue; } }
+      if (j && j.error && !j.registros && !j.data){ last = String(j.error).slice(0,40); continue; }
+      if (i === 1) PROXY_FAILS = 0;
+      return j;
+    } catch(e){ last = String(e).slice(0,40); }
+    if (i === 1 && ++PROXY_FAILS >= 4) PREF = 2;            // allorigins cayó: pasar a jina
+  }
+  throw new Error(last);
+}
+
+/* ---------- consulta de un título ---------- */
+async function check(d){
+  const url = t => `${API}/v2/consulta/pesquisa_geral/${rid()}?termo_pesquisa=${encodeURIComponent(t)}`
+          + `&coluna_um=LIVRE&page=1&perPage=20&orderBy=obra&direction=C&fB=4`;
+  let j = await jsonFetch(url(d.q));
+  if (!j && d.any && d.any[0]) j = await jsonFetch(url(d.any[0]));   // el buscador falla con “título + autor”; reintenta solo con el título
+  if (!j) return {s:"none"};
+
+  const recs = (j.registros || []).filter(r=>{
+    const t = norm(r.descricao);
+    const ok = d.any.some(a => t.includes(norm(a)));
+    const bad = (d.none||[]).some(a => t.includes(norm(a)));
+    const au = AUT[d.id];
+    const aut = au ? new RegExp(au).test(norm((r.autor||"") + " " + (r.autor_principal||""))) : true;
+    return ok && !bad && aut;
+  }).slice(0, 8);
+
+  const out = {disp:[], dates:[], transit:false, reserved:false, acervo:"", n:0, loc:{}};
+  for (const rec of recs){
+    let ex = null;
+    try { ex = await jsonFetch(`${API}/collection-data/${rec.cod_acervo}/exemplary-data`); } catch(e){ continue; }
+    for (const g of (ex?.data?.copies || [])){
+      if (String(g.codLibrary) !== "4") continue;
+      const cl = (g.class || "").trim();
+      for (const c of (g.copies || [])){
+        const st = norm((c.desc_situacao || "").trim());
+        const topo = (c.classificacao || "").trim() || cl;
+        const libre = String(c.existe_disponibilidade || "").toUpperCase() === "S";
+        if (st === "normal" && libre && topo && !/^consultar/i.test(topo)){
+          out.disp.push(topo);
+          out.n++;
+          if (!out.acervo) out.acervo = rec.cod_acervo;
+          const loc = (c.desc_local_exemplar || "General").trim();
+          out.loc[loc] = (out.loc[loc] || 0) + 1;
+        } else if (st.startsWith("emprestado")){
+          out.dates.push(c.data_dev_prevista_web || "");
+        } else if (st.startsWith("malote")){
+          out.transit = true;
+        } else if (st.startsWith("reservado")){
+          out.reserved = true;
+        }
+      }
+    }
+  }
+  let s = "none";
+  if (out.disp.length) s = "disp";
+  else if (out.reserved) s = "reserved";
+  else if (out.dates.length) s = "loan";
+  else if (out.transit) s = "transit";
+
+  out.dates.sort((a,b)=>dnum(a)-dnum(b));
+  return {s, topo:[...new Set(out.disp)].slice(0,4), date: out.dates[0] || "",
+          n: out.n, acervo: out.acervo, loc: out.loc};
+}
+
+/* ---------- sincronización ---------- */
+const SYNCKEY = "pl-sync-v1";
+let busy = false;
+
+async function sync(restart){
+  if (busy) return;
+  const cached = JSON.parse(localStorage.getItem(CACHE) || "null");
+  if (cached) { STATE = cached.data; paint(cached.ts); }
+  else if (typeof SEED !== "undefined" && SEED) { STATE = SEED.items; paint(SEED.ts); }
+
+  busy = true;
+  const dot = document.getElementById("dot"), txt = document.getElementById("synctxt"), pr = document.getElementById("syncprog");
+  dot.className = "dot busy"; txt.textContent = "Consultando el catálogo de BibloRed…";
+  pr.textContent = "";
+
+  // cola reanudable: si se cierra la página, al volver sigue donde iba
+  let S = null;
+  try { S = JSON.parse(localStorage.getItem(SYNCKEY) || "null"); } catch(e){}
+  if (restart || !S || !S.pending || Date.now() - S.ts > 12*3600*1000){
+    S = {ts: Date.now(), pending: DATA.map(d=>d.id), res:{}, tries:{}};
+  }
+  if (Object.keys(S.res).length){ STATE = Object.assign({}, STATE, S.res); paint(S.ts); }
+
+  await probeTransport();
+
+  const deadline = Date.now() + 7*60*1000;
+  let fail = 0;
+  const queue = [...S.pending];
+  const results = S.res;
+
+  async function worker(){
+    while (queue.length && Date.now() < deadline){
+      const id = queue.shift();
+      const d = info(id);
+      if (!d) continue;
+      try { results[id] = await check(d); S.tries[id] = 0; }
+      catch(e){
+        S.tries[id] = (S.tries[id]||0) + 1;
+        if (S.tries[id] < 2) queue.push(id); else fail++;
+      }
+      S.pending = [...queue]; S.res = results;
+      try { localStorage.setItem(SYNCKEY, JSON.stringify(S)); } catch(e){}
+      pr.textContent = `${DATA.length - queue.length}/${DATA.length}`;
+      STATE = Object.assign({}, STATE, results);
+    }
+  }
+  await Promise.all([worker(), worker(), worker()]);
+
+  busy = false;
+
+  if (!Object.keys(results).length && fail){
+    dot.className = "dot";
+    txt.textContent = "No se pudo consultar BibloRed. Se muestran los últimos datos guardados.";
+    pr.textContent = "";
+    vlog("no hubo respuesta del catálogo; se conservan los datos anteriores", "warn");
+    return;
+  }
+
+  const complete = queue.length === 0;
+  const ts = Date.now();
+  if (complete){
+    STATE = results;
+    localStorage.setItem(CACHE, JSON.stringify({ts, data: STATE}));
+    localStorage.removeItem(SYNCKEY);
+    dot.className = fail ? "dot" : "dot live";
+    txt.textContent = fail
+      ? `Consultados ${DATA.length-fail} de ${DATA.length} títulos (hubo fallos de red).`
+      : `Datos de BibloRed al ${new Date(ts).toLocaleString("es-CO",{dateStyle:"medium",timeStyle:"short"})} · consultado ahora`;
+    paint(ts);
+  } else {
+    STATE = Object.assign({}, STATE, results);
+    paint(cached ? cached.ts : (SEED ? SEED.ts : ts));
+    dot.className = "dot busy";
+    txt.textContent = `Comprobados ${DATA.length-queue.length} de ${DATA.length} títulos. Pulsa “Sincronizar ahora” para continuar.`;
+  }
+  pr.textContent = "";
+  setTimeout(vigia, 1200);        // el vigía entra justo después de sincronizar
+}
+
+/* ---------- pintura ---------- */
+const hoyNum = () => { const d = new Date(); return d.getFullYear()*10000 + (d.getMonth()+1)*100 + d.getDate(); };
+const vencida = s => dnum(s) < hoyNum();
+const desde = ts => {
+  const m = Math.round((Date.now()-ts)/60000);
+  if (m < 1) return "hace segundos";
+  if (m < 60) return `hace ${m} min`;
+  const h = Math.round(m/60);
+  return h < 24 ? `hace ${h} h` : `hace ${Math.round(h/24)} días`;
+};
+const ver = q => `https://catalogo.biblored.gov.co/?q=${encodeURIComponent(q)}&for=LIVRE`;
+const ejemplares = a => `https://catalogo.biblored.gov.co/acervo/${a}/exemplares`;
+
+function chipFor(id){
+  const st = STATE[id];
+  if (!st) return '<span class="chip">sin datos</span>';
+  if (st.s === "disp") return '<span class="chip ok">disponible</span>';
+  if (st.s === "loan") return vencida(st.date)
+    ? `<span class="chip bad">prestado · fecha vencida (${dfmt(st.date)})</span>`
+    : `<span class="chip warn">prestado · vuelve ${dfmt(st.date)}</span>`;
+  if (st.s === "reserved") return '<span class="chip bad">reservado</span>';
+  if (st.s === "transit") return '<span class="chip bad">en tránsito a VB</span>';
+  return '<span class="chip bad">no está en la sede</span>';
+}
+
+const CATS = ["Poder","Filosofía","Existencial","Distopía","Clásicos","Novela s. XX",
+  "Espiritual","Interior","Metafísica","Estoicismo","Crecimiento","Productividad","Finanzas"];
+
+function ficha(d){
+  const s = STATE[d.id] || {};
+  const parts = [chipFor(d.id)];
+  if (s.s === "disp"){
+    const topo = (s.topo || []).slice(0, 3).join(" · ");
+    if (topo) parts.push(`<span class="mono">${esc(topo)}</span>`);
+    if (s.n) parts.push(`<span>${s.n} ejempl.</span>`);
+    if (s.acervo) parts.push(`<a class="cl" href="${ejemplares(s.acervo)}" target="_blank" rel="noopener" title="Ver los ejemplares de este título">ejemplares</a>`);
+  } else if (s.s === "loan" && s.date){
+    parts.push(`<span>vuelve ${dfmt(s.date)}</span>`);
+  } else if (s.s === "transit"){
+    parts.push(`<span>en camino a la sede</span>`);
+  }
+  const x = parts.join('<span class="sep">·</span>');
+  return `<article class="bk">
+    <div class="t"><a href="${ver(d.q)}" target="_blank" rel="noopener" title="Comprobar en el catálogo BibloRed">${esc(d.t)}</a></div>
+    <div class="a">${esc(d.a)}</div>
+    <p class="s">${esc(d.r || "")}</p>
+    <div class="x">${x}</div>
+  </article>`;
+}
+
+function paint(ts){
+  window.__ts = ts;
+
+  const disp = DATA.filter(d=>STATE[d.id]?.s==="disp");
+  const loan = DATA.filter(d=>STATE[d.id]?.s==="loan");
+  const extra = DATA.filter(d=>["reserved","transit"].includes(STATE[d.id]?.s));
+  const none = DATA.filter(d=>!STATE[d.id] || STATE[d.id].s==="none");
+
+  const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+  setTxt("stDisp", disp.length);
+  setTxt("stLoan", loan.length + extra.length);
+  setTxt("stNone", none.length);
+  setTxt("h1n", DATA.length + " libros");
+
+  // catálogo por temas
+  const cont = document.getElementById("catalogo");
+  if (cont){
+    cont.innerHTML = CATS.filter(c => DATA.some(d=>d.c===c)).map(c=>{
+      const books = DATA.filter(d=>d.c===c);
+      const listos = books.filter(d=>STATE[d.id]?.s==="disp").length;
+      const cnt = `${books.length} ${books.length===1?"título":"títulos"}` +
+                  (listos ? ` · ${listos} disponible${listos>1?"s":""} en la sede` : "");
+      return `<div class="cat"><h3>${esc(c)} <span class="cnt">${cnt}</span></h3>
+        <div class="bks">${books.map(ficha).join("")}</div></div>`;
+    }).join("");
+  }
+
+  // comprar: los que no están, con búsqueda en Buscalibre
+  const extraList = document.getElementById("extraList");
+  if (extraList) extraList.innerHTML = none.map(d=>
+    `<li>${esc(d.t)} — ${esc(d.a)} · <a href="https://www.buscalibre.com.co/libros/search?q=${encodeURIComponent(d.t)}" target="_blank" rel="noopener">Buscalibre</a></li>`
+  ).join("") || '<li style="color:var(--dim)">Nada pendiente.</li>';
+
+  // sello de frescura
+  const when = ts ? new Date(ts).toLocaleString("es-CO",{dateStyle:"medium",timeStyle:"short"}) : "—";
+  const txt = document.getElementById("synctxt");
+  if (txt && !busy && ts) txt.textContent = `Datos de BibloRed al ${when} · ${desde(ts)}`;
+  clearInterval(window.__lbl);
+  if (ts) window.__lbl = setInterval(()=>{
+    if (!busy && txt) txt.textContent = `Datos de BibloRed al ${when} · ${desde(ts)}`;
+  }, 60000);
+}
+
+/* ===================== VIGÍA: autocontrol no interactivo ===================== */
+/* Ciclo observar → decidir → actuar → verificar, sin chat.
+   1) Lee la pantalla y los datos y detecta incoherencias.
+   2) Reconsulta BibloRed una muestra (títulos frágiles + aleatorios) y corrige
+      lo que haya cambiado desde la última sincronización.
+   3) Repinta, arregla caché y reintenta si la red falló.
+   4) Si se define IA_URL, manda el informe y muestra el diagnóstico del modelo;
+      sin IA_URL funciona solo con reglas (la página es pública, no lleva claves). */
+const IA_URL = "";                       // ej: "https://mi-worker.dev/diag"  (POST informe -> {diagnostico, acciones})
+const VKEY = "pl-vigia-v1";
+let VLOG = [];
+try { VLOG = JSON.parse(localStorage.getItem(VKEY) || "[]"); } catch(e){ VLOG = []; }
+let VSTAT = { checks: 0, fixes: 0, disc: 0, ultima: 0, estado: "init", ia: "" };
+const lbl = s => ({disp:"disponible", loan:"prestado", reserved:"reservado", transit:"en tránsito", none:"no está"}[s] || s);
+
+function vlog(msg, kind){
+  VLOG.push({ t: Date.now(), msg, kind: kind || "info" });
+  if (VLOG.length > 40) VLOG.shift();
+  try { localStorage.setItem(VKEY, JSON.stringify(VLOG)); } catch(e){}
+  vui();
+}
+function vui(){
+  const dot = document.getElementById("vdot"), txt = document.getElementById("vtxt");
+  if (!dot || !txt) return;
+  const cls = VSTAT.estado === "ok" ? "ok" : VSTAT.estado === "bad" ? "bad" : VSTAT.estado === "fix" ? "warn" : "";
+  dot.className = "vdot " + cls;
+  txt.textContent = VSTAT.estado === "ok" ? "Vigía: datos comprobados"
+    : VSTAT.estado === "bad" ? "Vigía: revisar"
+    : VSTAT.estado === "fix" ? "Vigía: corrigiendo"
+    : "Vigía: comprobando…";
+  const sum = document.getElementById("vsum");
+  if (sum) {
+    const h = VSTAT.ultima ? new Date(VSTAT.ultima).toLocaleTimeString("es-CO",{hour:"2-digit",minute:"2-digit"}) : "—";
+    sum.textContent = `${VSTAT.checks} comprobaciones · ${VSTAT.disc} discrepancias · ${VSTAT.fixes} correcciones · última ${h}`;
+  }
+  const list = document.getElementById("vlist");
+  if (list) list.innerHTML = VLOG.slice(-12).reverse().map(e =>
+    `<div class="vrow"><span class="vtime">${new Date(e.t).toLocaleTimeString("es-CO",{hour:"2-digit",minute:"2-digit"})}</span>
+     <span class="vk ${e.kind}">${e.kind === "fix" ? "corregido" : e.kind === "warn" ? "aviso" : "ok"}</span> ${e.msg}</div>`).join("");
+  const ia = document.getElementById("via");
+  if (ia) { ia.textContent = VSTAT.ia || ""; ia.hidden = !VSTAT.ia; }
+}
+
+const pick = (arr, n) => arr.map(v => [Math.random(), v]).sort((a,b) => a[0]-b[0]).slice(0, n).map(x => x[1]);
+
+async function vigia(){
+  if (busy) return;
+  if (!Object.keys(STATE).length) { VSTAT.estado = "init"; vui(); return; }
+
+  const inc = [];
+  const disp  = DATA.filter(d => STATE[d.id]?.s === "disp");
+  const loan  = DATA.filter(d => STATE[d.id]?.s === "loan");
+  const extra = DATA.filter(d => ["reserved","transit"].includes(STATE[d.id]?.s));
+
+  // 1) coherencia entre datos y pantalla
+  const fichas = document.querySelectorAll("#catalogo .bk").length;
+  if (fichas !== DATA.length) inc.push({k:"repintar", msg:`catálogo desalineado (${fichas} fichas / ${DATA.length} títulos)`});
+  if (document.getElementById("stDisp")?.textContent !== String(disp.length)) inc.push({k:"repintar", msg:"contador de disponibles desalineado"});
+
+  const main = document.querySelector("main");
+  if (main && /undefined|NaN/.test(main.innerText)) inc.push({k:"repintar", msg:"texto roto en pantalla (undefined/NaN)"});
+
+  disp.forEach(d => {
+    const s = STATE[d.id];
+    if (!s.topo || !s.topo.length) inc.push({k:"datos", msg:`${d.t}: aparece disponible sin topográfico`});
+    if (!s.n) inc.push({k:"datos", msg:`${d.t}: aparece disponible sin ejemplares`});
+  });
+  Object.keys(STATE).forEach(id => { if (!DATA.some(d => d.id === id)) inc.push({k:"datos", msg:`título desconocido en los datos: ${id}`}); });
+
+  // 2) reconfirmar contra BibloRed: la primera pasada revisa TODOS los disponibles
+  //    (es la afirmación crítica) y luego una muestra de frágiles + aleatorios
+  const fragiles = disp.filter(d => (STATE[d.id].n || 0) <= 2);
+  const otros = DATA.filter(d => !disp.includes(d));
+  const muestra = VSTAT.checks === 0
+    ? [...disp, ...pick(otros, 3)]
+    : [...pick(fragiles, 3), ...pick(otros, 2)];
+  let disc = 0, corregidos = 0;
+  for (const d of muestra){
+    let r;
+    try { r = await check(d); }
+    catch(e){ vlog(`no se pudo reconfirmar ${d.t}`, "warn"); continue; }
+    VSTAT.checks++;
+    const old = STATE[d.id];
+    if (!old) continue;
+    if (r.s !== old.s){
+      disc++; corregidos++;
+      vlog(`${d.t} pasó de ${lbl(old.s)} a ${lbl(r.s)} · actualizado`, "fix");
+      STATE[d.id] = r;
+    } else if (r.s === "disp" && (r.topo[0] || "") !== (old.topo[0] || "")){
+      corregidos++;
+      vlog(`${d.t}: topográfico actualizado (${r.topo[0] || "—"})`, "fix");
+      STATE[d.id] = r;
+    }
+  }
+  VSTAT.disc += disc;
+
+  // 3) reparaciones
+  let fixes = 0;
+  if (corregidos){
+    const c = JSON.parse(localStorage.getItem(CACHE) || "null");
+    if (c){ c.data = STATE; c.ts = Date.now(); localStorage.setItem(CACHE, JSON.stringify(c)); }
+    paint(Date.now()); fixes++;
+  }
+  if (inc.some(i => i.k === "repintar")){
+    paint(Date.now()); fixes++;
+    vlog(inc.filter(i => i.k === "repintar").map(i => i.msg).join(" · ") + " · repintado", "fix");
+  }
+  inc.filter(i => i.k === "datos").forEach(i => vlog(i.msg, "warn"));
+
+  VSTAT.fixes += fixes;
+  VSTAT.ultima = Date.now();
+  VSTAT.estado = inc.length ? "bad" : (fixes ? "fix" : "ok");
+  vui();
+
+  // 4) capa de modelo (opcional)
+  if (IA_URL && (inc.length || disc)) await iaDiagnostico({ incidencias: inc, discrepancias: disc, muestra: muestra.length, resumen: VSTAT });
+}
+
+async function iaDiagnostico(informe){
+  try {
+    const r = await fetch(IA_URL, { method:"POST", headers:{ "Content-Type":"application/json" }, body: JSON.stringify(informe) });
+    const j = await r.json();
+    VSTAT.ia = "IA: " + (j.diagnostico || j.respuesta || "sin diagnóstico");
+    const ok = Array.isArray(j.acciones) ? j.acciones : [];
+    if (ok.includes("resync")) { vlog("la IA pidió resincronizar", "fix"); sync(true); }
+    if (ok.includes("repintar")) paint(Date.now());
+    vui();
+  } catch(e){
+    VSTAT.ia = "IA: no disponible (" + (e.message || "error") + "); seguí con reglas";
+    vui();
+  }
+}
+
+/* ===================== MI LECTURA + BIBLIOTECARIO IA ===================== */
+const ML_KEY = "pl-mi-lectura-v1";
+const IA_ENDPOINT = "https://text.pollinations.ai/openai";
+const MAQ_FACE = "data:image/jpeg;base64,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";
+const IA_SYS = "Eres Niccolò Machiavelli, secretario florentino, consejero de lectura de este portafolio. Hablas en español, en primera persona, con voz seca, cortés y algo cínica; tratas los libros como asuntos de Estado (virtud, fortuna, poder, utilidad). Máximo 150 palabras, sin disculpas ni rodeos. Jamás inventas disponibilidad ni precios: usas los datos de catálogo que se te entregan. Cuando convenga mover al lector por la página, terminas con una o dos órdenes exactas, sin explicarlas: [[tab:libros]], [[tab:milectura]] o [[tab:comprar]]. Si recomiendas, das exactamente 5 líneas con el formato 'Título | Autor | por qué', sin numerar.";
+
+let MI = [];
+try { MI = JSON.parse(localStorage.getItem(ML_KEY) || "[]"); } catch(e){ MI = []; }
+if (!Array.isArray(MI)) MI = [];
+let FOTO = "";
+
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmtCOP = n => (n == null || isNaN(n)) ? "" : new Intl.NumberFormat("es-CO",{style:"currency",currency:"COP",maximumFractionDigits:0}).format(n);
+
+function guardarMI(){
+  try { localStorage.setItem(ML_KEY, JSON.stringify(MI)); }
+  catch(e){ alert("No se pudo guardar: la foto ocupa demasiado. Prueba con una imagen más pequeña."); }
+}
+
+function renderMi(){
+  const box = document.getElementById("mlList");
+  if (!box) return;
+  if (!MI.length){
+    box.innerHTML = '<p class="empty-note">Todavía no has añadido libros. Escribe el primero arriba y te digo si está en la Virgilio Barco o en Merlín.</p>';
+    return;
+  }
+  box.innerHTML = MI.map(it=>{
+    const total = +it.total || 0, page = +it.page || 0;
+    const pct = it.st === "terminado" ? 100 : (total ? Math.min(100, Math.round(page / total * 100)) : 0);
+    const cover = it.foto
+      ? `<img class="cover" src="${it.foto}" alt="Portada de ${esc(it.t)}">`
+      : `<div class="cover empty">📖</div>`;
+    const estado = it.st === "terminado" ? '<span class="chip ok">terminado</span>'
+      : it.st === "pendiente" ? '<span class="chip">pendiente</span>'
+      : '<span class="chip warn">leyendo</span>';
+    const linea = it.st === "terminado"
+      ? (total ? `Terminado · ${total} págs.` : "Terminado")
+      : (total ? `pág. ${page} de ${total} · ${pct}%` : (page ? `pág. ${page}` : "sin páginas anotadas"));
+    return `<article class="ml-card" data-id="${it.id}">
+      ${cover}
+      <div class="ml-main">
+        <div class="ml-top">
+          <div><div class="ml-title">${esc(it.t)}</div><div class="ml-author">${esc(it.a || "")}</div></div>
+          ${estado}
+        </div>
+        <div class="ml-prog"><i style="width:${pct}%"></i></div>
+        <div class="ml-num"><span>${linea}</span></div>
+        ${it.nota ? `<p class="ml-note">“${esc(it.nota)}”</p>` : ""}
+        <div class="ml-sit">${chipVB(it)}${chipML(it)}</div>
+        <div class="ml-act">
+          <button class="btn" data-act="mas">+10 págs</button>
+          <button class="btn" data-act="fin">${it.st === "terminado" ? "Volver a leyendo" : "Marcar terminado"}</button>
+          <button class="btn" data-act="ver">Volver a comprobar</button>
+          <button class="btn ghost" data-act="del">Quitar</button>
+        </div>
+      </div>
+    </article>`;
+  }).join("");
+}
+
+function chipVB(it){
+  const v = it.vb;
+  if (!v) return '<span class="chip"><span class="spin"></span>Virgilio Barco</span>';
+  if (v.s === "disp"){
+    const topo = (v.topo || []).join(" · ") || "—";
+    const t = v.acervo ? `<a href="${ejemplares(v.acervo)}" target="_blank" rel="noopener">${esc(topo)}</a>` : esc(topo);
+    return `<span class="chip ok">VB: disponible · ${t}</span>`;
+  }
+  if (v.s === "loan") return `<span class="chip warn">VB: prestado${v.date ? ` · vuelve ${dfmt(v.date)}` : ""}</span>`;
+  if (v.s === "reserved") return '<span class="chip bad">VB: reservado</span>';
+  if (v.s === "transit") return '<span class="chip bad">VB: en tránsito a la sede</span>';
+  if (v.s === "err") return '<span class="chip warn">VB: sin respuesta</span>';
+  return '<span class="chip bad">VB: no está en la sede</span>';
+}
+
+const MERLIN_IG = "https://www.instagram.com/libreriamerlinoficial/";
+function chipML(it){
+  const m = it.ml;
+  if (!m) return '<span class="chip"><span class="spin"></span>Merlín</span>';
+  if (m.err) return `<span class="chip warn">Merlín: sin respuesta</span> <a href="${MERLIN_IG}" target="_blank" rel="noopener" style="font-size:11.5px">IG</a>`;
+  if (!m.length) return `<span class="chip bad">Merlín: no aparece</span> <a href="https://libreriamerlin.com.co/?s=${encodeURIComponent(it.t)}&post_type=product" target="_blank" rel="noopener" style="font-size:11.5px">buscar</a> <a href="${MERLIN_IG}" target="_blank" rel="noopener" style="font-size:11.5px">IG</a>`;
+  const p = m[0];
+  return `<span class="chip ok">Merlín: ${fmtCOP(p.price)}${p.stock ? "" : " · agotado"}</span> <a href="${p.url}" target="_blank" rel="noopener" style="font-size:11.5px">ver</a>`;
+}
+
+async function merlinBuscar(q){
+  const base = "https://libreriamerlin.com.co/wp-json/wc/store/v1/products?per_page=5&search=";
+  let arr = await jsonFetch(base + encodeURIComponent(q)).catch(()=>null);
+  if ((!arr || !arr.length) && q.includes(" ")){
+    const corto = q.split(/\s+/).slice(0,3).join(" ");
+    if (corto !== q) arr = await jsonFetch(base + encodeURIComponent(corto)).catch(()=>null);
+  }
+  if (!arr) throw new Error("sin respuesta de Merlín");
+  return (arr || []).slice(0,3).map(p=>({
+    name: p.name, url: p.permalink, stock: p.is_in_stock !== false,
+    price: p.prices ? (+p.prices.price / Math.pow(10, +p.prices.currency_minor_unit || 0)) : null
+  }));
+}
+
+async function verificarLibro(it){
+  it.vb = null; it.ml = null; renderMi();
+  try {
+    it.vb = await check({id:"mi_"+it.id, q: it.a ? `${it.t} ${it.a}` : it.t, any:[it.t], none:[], t:it.t, a:it.a || ""});
+  } catch(e){ it.vb = {s:"err"}; }
+  guardarMI(); renderMi();
+  try { it.ml = await merlinBuscar(it.t); }
+  catch(e){ it.ml = {err:true}; }
+  guardarMI(); renderMi();
+}
+
+document.getElementById("mlFoto")?.addEventListener("change", e=>{
+  const f = e.target.files && e.target.files[0];
+  if (!f) return;
+  const fr = new FileReader();
+  fr.onload = () => {
+    const img = new Image();
+    img.onload = () => {
+      const k = Math.min(1, 640 / Math.max(img.width, img.height));
+      const c = document.createElement("canvas");
+      c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+      c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+      FOTO = c.toDataURL("image/jpeg", .72);
+      document.getElementById("mlPrev").innerHTML = `<img src="${FOTO}" alt="Portada">`;
+    };
+    img.src = fr.result;
+  };
+  fr.readAsDataURL(f);
+});
+
+document.getElementById("formLibro")?.addEventListener("submit", e=>{
+  e.preventDefault();
+  const t = document.getElementById("mlT").value.trim();
+  if (!t) return;
+  const it = {
+    id: "m" + Date.now(), t,
+    a: document.getElementById("mlA").value.trim(),
+    st: document.getElementById("mlS").value,
+    page: +document.getElementById("mlP").value || 0,
+    total: +document.getElementById("mlN").value || 0,
+    nota: document.getElementById("mlNota").value.trim(),
+    foto: FOTO, vb: null, ml: null
+  };
+  if (it.st === "terminado" && it.total) it.page = it.total;
+  MI.unshift(it); guardarMI(); renderMi();
+  e.target.reset(); FOTO = ""; document.getElementById("mlPrev").innerHTML = "";
+  verificarLibro(it);
+});
+
+document.getElementById("mlList")?.addEventListener("click", e=>{
+  const b = e.target.closest("button[data-act]");
+  if (!b) return;
+  const card = e.target.closest(".ml-card");
+  const it = MI.find(x=>x.id === card.dataset.id);
+  if (!it) return;
+  const act = b.dataset.act;
+  if (act === "mas"){
+    it.page = (it.page || 0) + 10;
+    if (it.total) it.page = Math.min(it.page, it.total);
+    if (it.total && it.page >= it.total){ it.page = it.total; it.st = "terminado"; }
+  }
+  if (act === "fin"){
+    if (it.st === "terminado") it.st = "leyendo";
+    else { it.st = "terminado"; if (it.total) it.page = it.total; }
+  }
+  if (act === "ver"){ it.vb = null; it.ml = null; guardarMI(); verificarLibro(it); return; }
+  if (act === "del"){
+    if (!confirm("¿Quitar este libro de tu lista?")) return;
+    MI = MI.filter(x=>x !== it);
+  }
+  guardarMI(); renderMi();
+});
+
+/* ---- bibliotecario IA ---- */
+/* ===================== Maquiavelo: motor del consejero ===================== */
+async function iaSay(prompt){
+  const u = "https://text.pollinations.ai/" + encodeURIComponent(String(prompt).slice(0, 3200)) +
+            "?model=openai&system=" + encodeURIComponent(IA_SYS) +
+            "&referrer=" + encodeURIComponent(location.hostname || "leo457-pro.github.io");
+  const r = await timedFetch(u, 45000);
+  if (r.status === 402) throw new Error("limite");
+  if (!r.ok) throw new Error("IA HTTP " + r.status);
+  const txt = (await r.text()).trim();
+  if (!txt || txt.charAt(0) === "<") throw new Error("vacia");
+  return txt;
+}
+
+const ctxCatalogo = () => DATA.map(d=>`${d.t} — ${d.a} (${d.c})`).join("\n");
+
+const vbDesc = v => !v ? "sin respuesta"
+  : v.s === "disp" ? `disponible (topográfico ${(v.topo||[]).join(", ")||"—"})`
+  : v.s === "loan" ? `prestado${v.date ? ", vuelve " + dfmt(v.date) : ""}`
+  : v.s === "reserved" ? "reservado" : v.s === "transit" ? "en tránsito a la sede" : "no está en la sede";
+
+const mlDesc = m => !m || m.err ? "sin respuesta"
+  : !m.length ? "no aparece en la tienda"
+  : m.map(p=>`${p.name}: ${fmtCOP(p.price)}${p.stock ? "" : " (agotado)"}`).join("; ");
+
+function bloqueResultados(vb, ml, q){
+  let h = '<div class="dispo"><div class="h">Virgilio Barco</div>';
+  if (!vb) h += "sin respuesta del catálogo";
+  else if (vb.s === "disp") h += `disponible · ${esc((vb.topo||[]).join(" · "))}${vb.acervo ? ` · <a href="${ejemplares(vb.acervo)}" target="_blank" rel="noopener">ejemplares</a>` : ""}`;
+  else if (vb.s === "loan") h += `prestado${vb.date ? ` · vuelve ${dfmt(vb.date)}` : ""}`;
+  else if (vb.s === "reserved") h += "reservado";
+  else if (vb.s === "transit") h += "en tránsito a la sede";
+  else h += "no está en la sede";
+  h += "</div>";
+  h += '<div class="dispo"><div class="h">Librería Merlín</div>';
+  if (!ml || ml.err) h += `sin respuesta · <a href="${MERLIN_IG}" target="_blank" rel="noopener">ver Instagram</a>`;
+  else if (!ml.length) h += `no aparece · <a href="https://libreriamerlin.com.co/?s=${encodeURIComponent(q)}&post_type=product" target="_blank" rel="noopener">buscar en la tienda</a>`;
+  else ml.slice(0,2).forEach(p=>{ h += `<div>${esc(p.name)} · ${fmtCOP(p.price)}${p.stock ? "" : " · agotado"} · <a href="${p.url}" target="_blank" rel="noopener">ver</a></div>`; });
+  return h + "</div>";
+}
+
+const chat = document.getElementById("iaChat");
+function addMsg(kind, html){
+  if (!chat) return null;
+  const d = document.createElement("div");
+  d.className = "ia-msg " + kind;
+  d.innerHTML = html;
+  chat.appendChild(d);
+  chat.scrollTop = chat.scrollHeight;
+  return d;
+}
+
+/* ---- pestañas ---- */
+const SECCIONES = [...document.querySelectorAll("main > section")].map(s=>s.id);
+const NOMBRE_TAB = {libros:"Libros", milectura:"Mi lectura", comprar:"Comprar"};
+function irA(id){
+  if (!SECCIONES.includes(id)) id = SECCIONES[0];
+  document.querySelectorAll("main > section").forEach(s=>s.classList.toggle("on", s.id === id));
+  document.querySelectorAll("nav a[data-tab]").forEach(a=>{
+    const on = a.dataset.tab === id;
+    a.classList.toggle("on", on);
+    a.setAttribute("aria-selected", String(on));
+  });
+  history.replaceState(null, "", "#" + id);
+  window.scrollTo(0, 0);
+}
+function parseAcciones(txt){
+  const acts = [];
+  const limpio = String(txt || "").replace(/\[\[tab:([a-z-]+)\]\]/gi, (m, id)=>{
+    if (NOMBRE_TAB[id] && !acts.includes(id)) acts.push(id);
+    return "";
+  }).replace(/\n{3,}/g, "\n\n").trim();
+  return {texto: limpio, acts};
+}
+function botonesTab(acts){
+  if (!acts || !acts.length) return "";
+  return '<div class="maq-tabs">' + [...new Set(acts)].map(id =>
+    `<button type="button" class="ir" data-go="${id}">Ir a ${NOMBRE_TAB[id]}</button>`).join("") + "</div>";
+}
+
+/* ---- entender la pregunta ---- */
+const STOP = new Set(("el la los las un una unos unas de del al a en y o que qué por para con sin mi me te se su sus es son esta está estan hay tienes tiene quiero queria buscar busca buscame donde dónde como cómo cual cuál libro libros leo leer dime puedes podrias favor").split(" "));
+const tokens = s => norm(s).replace(/[^a-z0-9ñ ]+/g, " ").split(/\s+/).filter(w => w.length > 2 && !STOP.has(w));
+
+function buscarEnCatalogo(q){
+  const t = tokens(q);
+  if (!t.length) return null;
+  let best = null, bestScore = 0;
+  for (const d of DATA){
+    const hay = norm(d.t + " " + d.a);
+    let sc = 0;
+    for (const w of t) if (hay.includes(w)) sc += (w.length > 4 ? 2 : 1);
+    if (sc > bestScore){ bestScore = sc; best = d; }
+  }
+  return bestScore >= 2 ? best : null;
+}
+
+const DESTINOS = [
+  ["milectura", /mi lectura|lo que estoy leyendo|estoy leyendo|mis libros|progreso/],
+  ["comprar", /comprar|comprarlo|precio|cuanto vale|donde lo consigo|buscalibre/],
+  ["libros", /libros|catalogo|catálogo|temas|categorias|categorías|virgilio barco|disponib|que hay|qué hay|prestado/]
+];
+function detectarDestino(q){
+  const s = norm(q);
+  for (const [id, re] of DESTINOS) if (re.test(s)) return id;
+  return null;
+}
+
+const RAZON = {
+  "Poder": "para entender cómo se toma el mando y, sobre todo, cómo se conserva",
+  "Existencial": "para mirar de frente lo que la vida no perdona",
+  "Distopía": "para reconocer el poder cuando se disfraza de orden",
+  "Clásicos": "porque lo que dura siglos ya demostró su utilidad",
+  "Novela s. XX": "para ver el siglo pasado en el espejo de una conciencia",
+  "Espiritual": "para gobernar primero el ánimo propio",
+  "Interior": "para no ser extranjero en vuestra propia casa",
+  "Crecimiento": "para adquirir virtud sin depender de la fortuna",
+  "Productividad": "para que el tiempo os sirva y no os gobierne",
+  "Finanzas": "porque sin dinero no hay consejo que valga ni príncipe que dure",
+  "Metafísica": "para preguntar lo que los príncipes nunca preguntan",
+  "Estoicismo": "para lo que no está en vuestra mano",
+  "Filosofía": "para aprender a distinguir la apariencia del hecho"
+};
+
+const FRASES = {
+  milectura: "Bien está mirar lo propio antes que lo ajeno. Ahí lleváis la cuenta de lo que leéis y lo que os falta.",
+  libros: "El catálogo es la única verdad de esta casa: lo que dice que está, está. Lo demás son promesas.",
+  comprar: "Cuando el libro no está en la biblioteca, se compra; cuando no se compra, se pide prestado; cuando no, se olvida.",
+  default: "Os llevo a donde conviene."
+};
+
+function textoFicha(d, vb, ml){
+  let s = `«${d.t}», de ${d.a}. En la Virgilio Barco ${vbDesc(vb)}.`;
+  if (vb && vb.s === "disp") s += " Está a mano: tomadlo ahora, que la ocasión tiene alas cortas.";
+  else if (vb && vb.s === "loan") s += " Quien lo tiene lo está usando; la paciencia también es una forma de poder.";
+  else if (vb && vb.s === "none") s += " No está en esta sede: no gastéis el viaje.";
+  if (!ml || ml.err) s += " De Merlín no he sabido responder.";
+  else if (!ml.length) s += " En Merlín no lo tienen listado.";
+  else s += ` En Merlín lo venden por ${fmtCOP(ml[0].price)}${ml[0].stock ? "" : " (agotado)"}.`;
+  return s;
+}
+
+function listaDisponibles(n){
+  const listos = DATA.filter(d => STATE[d.id] && STATE[d.id].s === "disp").slice(0, n);
+  if (!listos.length) return "";
+  return '<div class="dispo"><div class="h">Hoy en la sede</div>' +
+    listos.map(d=>`${esc(d.t)} — ${esc(d.a)}`).join("<br>") + "</div>";
+}
+
+async function preguntar(q){
+  q = (q || "").trim();
+  if (!q) return;
+  abrirMaq(true);
+  addMsg("user", esc(q));
+  const tmp = addMsg("bot", '<span class="spin"></span>Consultando el catálogo de la Virgilio Barco…');
+
+  const hit = buscarEnCatalogo(q);
+  const exacto = DATA.find(d => norm(q).includes(norm(d.t)));
+  const catHit = CATS.find(c => norm(q).includes(norm(c)));
+  if (exacto || (!catHit && hit)){
+    const d = exacto || hit;
+    let vb = STATE[d.id];
+    if (!vb || vb.s === "err") { try { vb = await check(d); } catch(e){} }
+    let ml = null;
+    try { ml = await merlinBuscar(d.t); } catch(e){ ml = {err:true}; }
+    const extra = ["libros"];
+    if (MI.some(x => norm(x.t).split(" ").some(w => norm(d.t).includes(w)))) extra.push("milectura");
+    tmp.innerHTML = `<div>${esc(textoFicha(d, vb, ml))}</div>` + bloqueResultados(vb, ml, d.t) + botonesTab(extra);
+    chat.scrollTop = chat.scrollHeight;
+    return;
+  }
+
+  if (catHit){
+    const books = DATA.filter(d => d.c === catHit);
+    const listos = books.filter(d => STATE[d.id]?.s === "disp");
+    const resto = books.filter(d => STATE[d.id]?.s !== "disp");
+    const quiereDisp = /disponib|tener|hoy|sala|prestad|llego/.test(norm(q));
+    let h = `<div>En <b>${esc(catHit)}</b> hay ${books.length} títulos` +
+      (listos.length ? `, y hoy se pueden tomar ${listos.length}:` : ", y hoy ninguno está en la sede:") + "</div>";
+    if (listos.length) h += '<div class="dispo"><div class="h">Disponibles ahora en la Virgilio Barco</div>' +
+      listos.map(d=>`<b>${esc(d.t)}</b> — ${esc(d.a)}<div style="color:var(--dim);font-size:12px">${esc((STATE[d.id].topo||[])[0] || "")}</div>`).join("") + "</div>";
+    if (!quiereDisp || !listos.length){
+      h += '<div class="dispo"><div class="h">' + (listos.length ? "Los demás, por si los queréis pedir" : "Todos, con su estado") + "</div>" +
+        resto.map(d=>`${esc(d.t)} — ${esc(d.a)} ${chipFor(d.id)}`).join("<br>") + "</div>";
+    }
+    tmp.innerHTML = h + botonesTab(["libros", "comprar"]);
+    chat.scrollTop = chat.scrollHeight;
+    return;
+  }
+
+  if (/recomiend|sugier|parecid|que leo|qué leo|regal/.test(norm(q))) { tmp.remove(); return recomendar(); }
+
+  const destino = detectarDestino(q);
+  if (destino){
+    tmp.innerHTML = `<div>${esc(FRASES[destino] || FRASES.default)}</div>` + botonesTab([destino]);
+    irA(destino);
+    setTimeout(()=>abrirMaq(false), 1100);
+    chat.scrollTop = chat.scrollHeight;
+    return;
+  }
+
+  let libre = null;
+  try {
+    libre = await iaSay(`${q}\n\nContexto real del catálogo (no inventes disponibilidad ni precios fuera de esto):\n${ctxCatalogo().slice(0, 2200)}\nDisponibles ahora en la Virgilio Barco: ${DATA.filter(d=>STATE[d.id]&&STATE[d.id].s==="disp").map(d=>d.t).join(", ")}.`);
+  } catch(e){}
+  const par = parseAcciones(libre || "");
+  if (par.texto){
+    tmp.innerHTML = `<div>${esc(par.texto).replace(/\n/g,"<br>")}</div>` + botonesTab(par.acts.length ? par.acts : ["libros"]);
+  } else {
+    tmp.innerHTML = `<div>No os voy a adornar con fábulas: el modelo que consulto está ocupado, y lo que sé con certeza es el catálogo. Si buscáis un título concreto, decidme cuál y os digo dónde está. Si queréis consejo, pedidme cinco libros y os los doy de los que hoy se pueden tener.</div>` + listaDisponibles(3) + botonesTab(["libros"]);
+  }
+  chat.scrollTop = chat.scrollHeight;
+}
+
+async function recomendar(){
+  abrirMaq(true);
+  const base = MI.find(x=>x.st === "leyendo") || MI[0];
+  const tmp = addMsg("bot", '<span class="spin"></span>Escogiendo entre lo que de verdad está a mano…');
+  const cat = base ? (DATA.find(d => norm(d.t).includes(norm(base.t.split(":")[0]))) || {}).c : null;
+  const ya = new Set(MI.map(x => norm(x.t)));
+  const disp = DATA.filter(d => STATE[d.id] && STATE[d.id].s === "disp" && !ya.has(norm(d.t)));
+  let pool = cat ? disp.filter(d => d.c === cat).concat(disp.filter(d => d.c !== cat)) : disp.slice();
+  if (pool.length < 5){
+    const otros = DATA.filter(d => !ya.has(norm(d.t)) && !pool.includes(d) && STATE[d.id] && STATE[d.id].s === "loan");
+    pool = pool.concat(otros);
+  }
+  const pick = pool.slice(0, 5);
+  const head = base
+    ? `Estando en «${base.t}», no os disperséis: cinco que conversan con él y hoy se pueden tener.`
+    : "Sin libro en la mano, empezad por lo seguro: cinco que hoy están en la sede.";
+  tmp.innerHTML = `<div>${esc(head)}</div>` + pick.map(d=>{
+    const st = STATE[d.id] || {};
+    const estado = st.s === "disp" ? ` · en la Virgilio Barco: ${esc((st.topo||[])[0] || "disponible")}`
+      : st.s === "loan" ? ` · prestado${st.date ? ", vuelve " + dfmt(st.date) : ""}` : "";
+    return `<div class="dispo"><b>${esc(d.t)}</b> — ${esc(d.a)}<div style="color:var(--dim);font-size:12.5px">${esc(RAZON[d.c] || "porque conviene tenerlo cerca")}${estado}</div></div>`;
+  }).join("") + botonesTab(["libros","milectura"]);
+  chat.scrollTop = chat.scrollHeight;
+}
+
+/* ---- panel de Maquiavelo ---- */
+const maqPanel = document.getElementById("maqPanel"), maqBtn = document.getElementById("maqBtn");
+let maqSaludo = false;
+function abrirMaq(open){
+  maqPanel.classList.toggle("open", open);
+  maqBtn.setAttribute("aria-expanded", String(open));
+  if (open){
+    if (!maqSaludo){
+      maqSaludo = true;
+      addMsg("bot", '<div>Os saludo, lector. Soy <b>Niccolò Machiavelli</b>, y de libros entiendo lo que de príncipes: importa menos lo que prometen que lo que de verdad está a mano. Decidme un título y os diré si la Virgilio Barco lo tiene, si Merlín lo vende y a qué pestaña conviene iros.</div>' +
+        botonesTab(["libros","milectura"]));
+    }
+    setTimeout(()=>{ const q = document.getElementById("iaQ"); if (q) q.focus({preventScroll:true}); }, 160);
+  }
+}
+maqBtn?.addEventListener("click", ()=>abrirMaq(!maqPanel.classList.contains("open")));
+document.getElementById("maqClose")?.addEventListener("click", ()=>abrirMaq(false));
+document.getElementById("abrirMaqNav")?.addEventListener("click", ()=>abrirMaq(true));
+document.getElementById("abrirMaq2")?.addEventListener("click", ()=>abrirMaq(true));
+document.getElementById("maqTabs")?.addEventListener("click", e=>{
+  const b = e.target.closest("button[data-tab]");
+  if (!b) return;
+  irA(b.dataset.tab); abrirMaq(false);
+});
+chat?.addEventListener("click", e=>{
+  const b = e.target.closest("button[data-go]");
+  if (!b) return;
+  irA(b.dataset.go);
+  abrirMaq(false);
+});
+document.addEventListener("keydown", e=>{ if (e.key === "Escape") abrirMaq(false); });
+
+document.querySelectorAll(".maq-face, .maq-mini").forEach(im=>{ im.src = MAQ_FACE; });
+
+document.getElementById("iaForm")?.addEventListener("submit", e=>{
+  e.preventDefault();
+  const q = document.getElementById("iaQ").value.trim();
+  if (!q) return;
+  document.getElementById("iaQ").value = "";
+  preguntar(q);
+});
+document.querySelectorAll(".ia-chips button").forEach(b=>{
+  b.addEventListener("click", ()=>{
+    if (/^Recomiéndame/i.test(b.dataset.p)) recomendar();
+    else preguntar(b.dataset.p);
+  });
+});
+
+renderMi();
+
+/* ---------- arranque ---------- */
+document.getElementById("syncBtn").addEventListener("click", ()=>sync(true));
+
+
+/* pinta con lo último guardado; si no hay nada, usa la instantánea incrustada.
+   No lanza la consulta completa sola: la deja al botón "Sincronizar ahora". */
+function bootPaint(){
+  let cached = null;
+  try { cached = JSON.parse(localStorage.getItem(CACHE) || "null"); } catch(e){}
+  if (cached && cached.data){ STATE = cached.data; paint(cached.ts); return; }
+  if (typeof SEED !== "undefined" && SEED){
+    STATE = SEED.items;
+    paint(SEED.ts);
+    const txt = document.getElementById("synctxt");
+    if (txt && !busy) txt.textContent = `Instantánea del catálogo al ${new Date(SEED.ts).toLocaleString("es-CO",{dateStyle:"medium",timeStyle:"short"})} · pulsa “Sincronizar ahora” para comprobar en vivo`;
+    return;
+  }
+  paint(null);
+  if (!busy) document.getElementById("synctxt").textContent = "Sin datos guardados todavía · pulsa “Sincronizar ahora”";
+}
+if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+window.scrollTo(0, 0);
+irA((location.hash || "#libros").slice(1));
+window.addEventListener("load", ()=>window.scrollTo(0, 0));
+setTimeout(()=>window.scrollTo(0, 0), 120);
+window.addEventListener("hashchange", ()=>{
+  const id = location.hash.slice(1);
+  if (SECCIONES.includes(id)) irA(id);
+});
+const pendingSync = localStorage.getItem(SYNCKEY);
+bootPaint();
+if (pendingSync){
+  const txt = document.getElementById("synctxt");
+  if (txt) txt.textContent = "Quedó una sincronización a medias · pulsa “Sincronizar ahora” para continuarla";
+}
+
+document.getElementById("vigiaBtn").addEventListener("click", () => {
+  const p = document.getElementById("vigiaPanel"), b = document.getElementById("vigiaBtn");
+  p.hidden = !p.hidden;
+  b.setAttribute("aria-expanded", String(!p.hidden));
+});
+vui();
+setInterval(vigia, 20*60*1000);          // revalidación periódica
+setTimeout(vigia, 12000);                // primera pasada si el sync ya terminó
+</script>
+
+
+</body>
+</html>
