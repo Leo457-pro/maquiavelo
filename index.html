@@ -1027,7 +1027,7 @@ function ficha(d){
   }
   const x = parts.join('<span class="sep">·</span>');
   return `<article class="bk">
-    <img class="cv" src="covers/${d.id}.jpg" alt="Portada de ${esc(d.t)}" loading="lazy" decoding="async" onerror="this.style.display='none'">
+    <img class="cv" src="covers/${d.id}.jpg" alt="Portada de ${esc(d.t)}" decoding="async" onerror="this.style.display='none'">
     <div class="bd">
     <div class="t"><a href="${d.u || ver(d.q)}" target="_blank" rel="noopener" title="${d.u ? "Ver la obra original en el catálogo BibloRed" : "Comprobar en el catálogo BibloRed"}">${esc(d.t)}</a></div>
     <div class="a">${esc(d.a)}</div>
